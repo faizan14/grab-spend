@@ -130,12 +130,36 @@ export async function ensureBankSeed(owner: string): Promise<{
     [owner],
   );
   const count = Number(existing[0]?.c ?? 0);
-  if (count > 0) return { seeded: false, count };
-
   const seed = await loadBankStatementSeed();
-  if (seed.length === 0) return { seeded: false, count: 0 };
-  const n = await upsertBankTransactions(owner, seed, "pdf");
-  return { seeded: true, count: n };
+  if (count === 0) {
+    if (seed.length === 0) return { seeded: false, count: 0 };
+    const n = await upsertBankTransactions(owner, seed, "pdf");
+    return { seeded: true, count: n };
+  }
+
+  // Cheap repairs for older PDF seeds (wrong direction / vendor labels).
+  await sql(
+    `update bank_transactions
+     set direction = 'credit', synced_at = now()
+     where owner = $1
+       and direction = 'debit'
+       and (
+         description ilike 'CA TRF IN%'
+         or description ilike 'TRF DEP%'
+         or description ilike 'FUNDS TRF%'
+       )`,
+    [owner],
+  );
+  await sql(
+    `update bank_transactions
+     set vendor = 'Uniqlo', synced_at = now()
+     where owner = $1
+       and description ilike '%UNIQLO%'
+       and vendor <> 'Uniqlo'`,
+    [owner],
+  );
+
+  return { seeded: false, count };
 }
 
 export async function listBankGrouped(owner: string): Promise<{

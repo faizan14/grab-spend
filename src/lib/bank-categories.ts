@@ -36,37 +36,78 @@ function includesAny(hay: string, needles: string[]): boolean {
   return needles.some((n) => hay.includes(n));
 }
 
+/** Whole-word / token style match so "fee" does not hit unrelated merchants. */
+function hasFeeToken(hay: string): boolean {
+  return (
+    /\bwithhold(?:ing)?(?:\s+tax)?\b/.test(hay) ||
+    /\b(?:bank|service|card|atm|transfer|fx|foreign)\s+(?:fee|charge|charges)\b/.test(
+      hay,
+    ) ||
+    /\b(?:fee|fees|charges?)\b/.test(hay) ||
+    /\b(?:gst|vat|stamp\s+duty|commission|fx\s*markup|markup)\b/.test(hay)
+  );
+}
+
 /**
  * Rule-based classification from vendor + description (+ direction).
  * Order matters: first match wins.
+ *
+ * Prefer specific merchant tokens in the description before broad vendor
+ * labels (e.g. UNIQLO must not stay under an EmQuartier grocery vendor).
  */
 const RULES: Rule[] = [
   {
-    category: "income",
-    test: (v, d, dir) =>
-      dir === "credit" &&
-      includesAny(`${v} ${d}`, [
-        "agoda payroll",
-        "agoda services",
-        "salary",
-        "interest",
-        "bonus interest",
-        "deposit / transfer",
-        "funds trf",
-        "trf dep",
-        "credit adj",
-        "ca trf in",
-        "misc cr",
-      ]),
+    category: "fees",
+    test: (v, d) => hasFeeToken(`${v} ${d}`),
   },
   {
-    category: "fees",
+    category: "income",
+    test: (v, d, dir) => {
+      const hay = `${v} ${d}`;
+      // Inflow ledger labels — even if the PDF seed stored the wrong direction.
+      if (
+        includesAny(hay, [
+          "ca trf in",
+          "trf dep",
+          "funds trf",
+          "interest credit",
+          "bonus interest",
+          "credit adj",
+          "misc cr",
+          "misc credit",
+        ])
+      ) {
+        return true;
+      }
+      return (
+        dir === "credit" &&
+        includesAny(hay, [
+          "agoda payroll",
+          "agoda services",
+          "salary",
+          "interest",
+          "deposit / transfer",
+        ])
+      );
+    },
+  },
+  {
+    category: "shopping",
     test: (v, d) =>
       includesAny(`${v} ${d}`, [
-        "withholding",
-        "withhold tax",
-        "fee",
-        "charge",
+        "uniqlo",
+        "ikea",
+        "zara",
+        "skechers",
+        "apple",
+        "h&m",
+        "kinokuniya",
+        "powerbuy",
+        "watsons",
+        "b2s",
+        "office mate",
+        "officemate",
+        "asia books",
       ]),
   },
   {
@@ -74,10 +115,9 @@ const RULES: Rule[] = [
     test: (v, d) =>
       includesAny(`${v} ${d}`, [
         "big c",
-        "emquartier",
         "gourmet market",
+        "emquartier-gourmet",
         "isf foods",
-        "gourmet",
         "tops",
         "villa market",
         "foodland",
@@ -94,9 +134,13 @@ const RULES: Rule[] = [
         "yogurtland",
         "long john",
         "laem charoen",
-        "hospitality",
+        "swensens",
+        "mcdonald",
+        "mcd-",
+        "elbasha",
         "cafe",
         "coffee",
+        "sunmoulin",
       ]),
   },
   {
@@ -110,20 +154,6 @@ const RULES: Rule[] = [
         "fare payment",
         "bts",
         "taxi",
-      ]),
-  },
-  {
-    category: "shopping",
-    test: (v, d) =>
-      includesAny(`${v} ${d}`, [
-        "ikea",
-        "uniqlo",
-        "central",
-        "zara",
-        "skechers",
-        "apple",
-        "paragon",
-        "mega bang",
       ]),
   },
   {
@@ -149,6 +179,18 @@ const RULES: Rule[] = [
       ]),
   },
   {
+    category: "shopping",
+    test: (v, d) =>
+      includesAny(`${v} ${d}`, [
+        "central dept",
+        "central world",
+        "centralworld",
+        "paragon",
+        "mega bang",
+        "mjt-",
+      ]),
+  },
+  {
     category: "transfers",
     test: (v, d) =>
       includesAny(`${v} ${d}`, [
@@ -167,7 +209,7 @@ const RULES: Rule[] = [
         "2c2p(thailand)",
         "trip.com",
         "agoda (2c2p)",
-        "cash",
+        "cash wd",
         "trf wd",
         "ca trf out",
       ]),
