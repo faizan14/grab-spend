@@ -52,3 +52,4 @@ next-env.d.ts
 helper/.browser-profile/
 helper/data/
 helper/node_modules/
+.neon
