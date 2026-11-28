@@ -149,8 +149,10 @@ export async function listBankByVendor(owner: string): Promise<{
     map.set(key, group);
   }
 
-  const vendors = [...map.values()].sort(
-    (a, b) => Math.abs(b.amount) - Math.abs(a.amount),
-  );
+  const vendors = [...map.values()].sort((a, b) => {
+    // Prefer highest spend (positive), then largest credit magnitude.
+    if (a.amount !== b.amount) return b.amount - a.amount;
+    return a.vendor.localeCompare(b.vendor);
+  });
   return { spent, received, count: rows.length, vendors };
 }
