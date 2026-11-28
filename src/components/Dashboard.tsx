@@ -2,14 +2,17 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import { formatThb, formatWhen, labelType } from "@/lib/format";
+import { formatThb, formatWhen, labelMonth, labelType } from "@/lib/format";
 import type { Totals, TypeBreakdown, TransactionRow } from "@/lib/types";
+import { SpendPie } from "./SpendPie";
 
 type StatsPayload = {
   currency: string;
   timezone: string;
   mode: "live" | "pdf" | "sample";
   lastSyncAt: string | null;
+  month: string;
+  months: string[];
   totals: Totals;
   breakdown: TypeBreakdown[];
   recent: TransactionRow[];
@@ -24,14 +27,19 @@ type OwnerProbe = {
 export function Dashboard() {
   const [stats, setStats] = useState<StatsPayload | null>(null);
   const [owner, setOwner] = useState<OwnerProbe | null>(null);
+  const [month, setMonth] = useState<string>("all");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const load = useCallback(async () => {
+  const load = useCallback(async (selectedMonth: string) => {
     setError(null);
     try {
+      const qs =
+        selectedMonth && selectedMonth !== "all"
+          ? `?month=${encodeURIComponent(selectedMonth)}`
+          : "";
       const [statsRes, ownerRes] = await Promise.all([
-        fetch("/api/stats"),
+        fetch(`/api/stats${qs}`),
         fetch("/api/owner"),
       ]);
       if (!statsRes.ok) {
@@ -39,7 +47,8 @@ export function Dashboard() {
         setLoading(false);
         return;
       }
-      setStats((await statsRes.json()) as StatsPayload);
+      const payload = (await statsRes.json()) as StatsPayload;
+      setStats(payload);
       if (ownerRes.ok) setOwner((await ownerRes.json()) as OwnerProbe);
     } catch {
       setError("Could not reach the dashboard API.");
@@ -49,10 +58,11 @@ export function Dashboard() {
   }, []);
 
   useEffect(() => {
-    void load();
-  }, [load]);
+    setLoading(true);
+    void load(month);
+  }, [load, month]);
 
-  if (loading) {
+  if (loading && !stats) {
     return (
       <div className="dash-shell">
         <p className="muted pulse">Loading Grab Spend…</p>
@@ -69,6 +79,8 @@ export function Dashboard() {
   }
 
   const maxType = Math.max(...stats.breakdown.map((b) => b.amount), 1);
+  const filtered = month !== "all";
+  const monthLabel = filtered ? labelMonth(month) : "All months";
 
   return (
     <div className="dash-shell">
@@ -88,7 +100,11 @@ export function Dashboard() {
           </p>
         </div>
         <div className="dash-actions fade-up delay-2">
-          <button type="button" className="btn-ghost" onClick={() => void load()}>
+          <button
+            type="button"
+            className="btn-ghost"
+            onClick={() => void load(month)}
+          >
             Refresh
           </button>
           {owner?.isOwner ? (
@@ -103,13 +119,40 @@ export function Dashboard() {
         </div>
       </section>
 
+      <section className="month-filter fade-up delay-1" aria-label="Month filter">
+        <p className="month-filter-label">Month</p>
+        <div className="month-chips" role="listbox" aria-label="Select month">
+          <button
+            type="button"
+            role="option"
+            aria-selected={month === "all"}
+            className={month === "all" ? "month-chip active" : "month-chip"}
+            onClick={() => setMonth("all")}
+          >
+            All
+          </button>
+          {stats.months.map((m) => (
+            <button
+              key={m}
+              type="button"
+              role="option"
+              aria-selected={month === m}
+              className={month === m ? "month-chip active" : "month-chip"}
+              onClick={() => setMonth(m)}
+            >
+              {labelMonth(m)}
+            </button>
+          ))}
+        </div>
+      </section>
+
       <section className="totals-grid">
         {(
           [
             ["Today", stats.totals.today],
             ["This week", stats.totals.week],
-            ["This month", stats.totals.month],
-            ["All synced", stats.totals.all],
+            [filtered ? monthLabel : "This month", stats.totals.month],
+            [filtered ? "In month" : "All synced", stats.totals.all],
           ] as const
         ).map(([label, value], i) => (
           <article key={label} className={`total-tile fade-up delay-${i + 1}`}>
@@ -117,6 +160,14 @@ export function Dashboard() {
             <p className="total-value">{formatThb(value)}</p>
           </article>
         ))}
+      </section>
+
+      <section className="panel pie-panel fade-up delay-2">
+        <div className="panel-head">
+          <h2>Spend mix</h2>
+          <span className="muted">{monthLabel}</span>
+        </div>
+        <SpendPie breakdown={stats.breakdown} />
       </section>
 
       <div className="dash-columns">
@@ -148,9 +199,15 @@ export function Dashboard() {
         <section className="panel fade-up delay-3">
           <div className="panel-head">
             <h2>Recent</h2>
-            <span className="muted">{stats.totals.count} bookings</span>
+            <span className="muted">
+              {stats.totals.count} booking{stats.totals.count === 1 ? "" : "s"}
+              {filtered ? ` · ${monthLabel}` : ""}
+            </span>
           </div>
           <ul className="tx-list">
+            {stats.recent.length === 0 && (
+              <li className="muted">No bookings in this month.</li>
+            )}
             {stats.recent.map((tx) => (
               <li key={tx.id} className="tx-row">
                 <div>
