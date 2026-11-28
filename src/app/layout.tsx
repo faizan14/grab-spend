@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Figtree, Syne } from "next/font/google";
-import { Nav } from "@/components/Nav";
+import { SideNav } from "@/components/SideNav";
 import "./globals.css";
 
 const syne = Syne({
@@ -18,7 +18,7 @@ const figtree = Figtree({
 export const metadata: Metadata = {
   title: "Grab Spend",
   description:
-    "Personal Grab spending tracker for Thailand (THB). Sync Help Centre booking history.",
+    "Personal Grab and bank spending tracker for Thailand (THB).",
 };
 
 export default function RootLayout({
@@ -32,9 +32,9 @@ export default function RootLayout({
         className={`${syne.variable} ${figtree.variable}`}
         style={{ fontFamily: "var(--font-body)" }}
       >
-        <div className="app-root">
-          <Nav />
-          {children}
+        <div className="app-shell">
+          <SideNav />
+          <main className="app-main">{children}</main>
         </div>
       </body>
     </html>

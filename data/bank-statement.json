@@ -1,0 +1,5952 @@
+[
+  {
+    "id": "cc30e88494fa4aa6ec9b7dda",
+    "dateTime": "2026-07-28T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "CASH",
+    "currency": "THB",
+    "amount": 1000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "6b91a952761d02ba0b6d659e",
+    "dateTime": "2026-07-28T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "CASH",
+    "currency": "THB",
+    "amount": 450.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "a443d7a605b7da5445eca6ab",
+    "dateTime": "2026-07-31T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "TRF DEP SATM",
+    "currency": "THB",
+    "amount": 50000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "096cdb7e375ca76fa17c37ec",
+    "dateTime": "2026-07-31T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "FUNDS TRF",
+    "currency": "THB",
+    "amount": 25000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "927f5f2c0b66cfe15b9c929d",
+    "dateTime": "2026-07-31T12:00:00+07:00",
+    "vendor": "Beirut Restaurant",
+    "description": "MISC DR - DEBIT CARD / BEIRUT RESTAURANT BANGKOK",
+    "currency": "THB",
+    "amount": 902.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "6da1bf67906f07bcd6c75901",
+    "dateTime": "2026-07-31T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / UNIQLO-EMQUARTIER BANGKOK",
+    "currency": "THB",
+    "amount": 2742.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "e2822fb3c438f82e2661c072",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "ATM cash withdrawal",
+    "description": "CASH WD SATM",
+    "currency": "THB",
+    "amount": 5000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "875343f320543dbcc81eed1a",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "020f9fa364d551b3a389c35b",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cdcefc33c6f810f89592a29d",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "Apple",
+    "description": "MISC DR - DEBIT CARD / APPLE HOSPITALITY BANGKOK",
+    "currency": "THB",
+    "amount": 739.44,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "8cc4839ad1c911d7c8527e49",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / EMQUARTIER-GOURMET / MARKETBANGKOK TH",
+    "currency": "THB",
+    "amount": 669.92,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "f00741add355152b72340587",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / EMQUARTIER-GOURMET / MARKETBANGKOK TH",
+    "currency": "THB",
+    "amount": 1378.88,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "16aa3693bc6e7d2c56b0c940",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "Interest",
+    "description": "INTEREST CREDIT",
+    "currency": "THB",
+    "amount": 1.73,
+    "direction": "credit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "9d0f8f3915201df2ad3ba004",
+    "dateTime": "2026-08-01T12:00:00+07:00",
+    "vendor": "Withholding tax",
+    "description": "WITHHOLDING TAX DR",
+    "currency": "THB",
+    "amount": 0.25,
+    "direction": "debit",
+    "sourceFile": "eStatements-4.pdf"
+  },
+  {
+    "id": "dab8bac55e28fc6e066cd3e0",
+    "dateTime": "2026-08-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / GRABTAXI A.RATCHATHEWITH",
+    "currency": "THB",
+    "amount": 5.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e9767e36d3146de50fa308f7",
+    "dateTime": "2026-08-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 287.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c4c1d17abe16bbbd14a2ff1f",
+    "dateTime": "2026-08-02T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "649d068b8d52745625ebb5a3",
+    "dateTime": "2026-08-02T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 346.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cd8b6c402fb13888583a3a5a",
+    "dateTime": "2026-08-02T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 247.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "b00840ff4470bc6089404bf5",
+    "dateTime": "2026-08-02T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 99.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ff0e11f83d4b040b7023b2b7",
+    "dateTime": "2026-08-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 301.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fab4b0e9d900d7be7bc8a55b",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "Interest",
+    "description": "BONUS INTEREST",
+    "currency": "THB",
+    "amount": 1.74,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "d59a3ec744c407665108cc52",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "Withholding tax",
+    "description": "WITHHOLD TAX DEBIT",
+    "currency": "THB",
+    "amount": 0.26,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9ceee6252879583cc78723e5",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "FUNDS TRF",
+    "currency": "THB",
+    "amount": 25000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ee4f507bc0d7de9895927d4f",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 148.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1f4b1ee4d8ab7a9fb4b75008",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 115.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "12fade260f1ae3c0d07538c9",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "785030e3eb42303fdce1bcf8",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 129.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3b4fc88f83e53b5bc67595c6",
+    "dateTime": "2026-08-03T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 320.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "d039d6302aacdeee54e97b89",
+    "dateTime": "2026-08-04T12:00:00+07:00",
+    "vendor": "MRT / BEM",
+    "description": "MISC DR - DEBIT CARD / MRT-BEM Bangkok TH",
+    "currency": "THB",
+    "amount": 40.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "abdd67cdd882a5b8f799de91",
+    "dateTime": "2026-08-04T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 312.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e501d84787ad40de49b834ad",
+    "dateTime": "2026-08-04T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 160.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "d4beb6037fda4ff8f871b053",
+    "dateTime": "2026-08-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 61.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "911de4de8c3a563bc3f6d9bd",
+    "dateTime": "2026-08-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 213.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fc4b8056305dfb82bc183561",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "MRT / BEM",
+    "description": "MISC DR - DEBIT CARD / MRT-BEM Bangkok TH",
+    "currency": "THB",
+    "amount": 20.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "b8eb3f386f6696531583c9d6",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 143.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "246e362a9054df352fdca4bd",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 2500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "03de5b87d007cce3e1614aef",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 115.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "a533d1eaa881c54c97946c49",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "2ec4f416b576a55caf719812",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "5f71c83e149cd84f99881b68",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "Credit adjustment",
+    "description": "CREDIT ADJ",
+    "currency": "THB",
+    "amount": 5.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "2fd5bb3c2b4930e8109b2b36",
+    "dateTime": "2026-08-05T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 332.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "5cf1405a2e856154373babf2",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 101.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "547b60569853916eeaf17f0c",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 80.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "2eafe9ee35166d323bfc7390",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 83.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "206d7e25a94d6a7eb1e2f9ee",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 15.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "f99f70fa603aec02bf725b14",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 92.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "6d8c0376486067581ea71cc8",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 10.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9e86ed7d7f95474410e8f400",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 49.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "99d210f621db87f563d4650b",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 756.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "33958a97d983f9f34780a8e8",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 382.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "2a03c927f3a6f6c203d1d7bb",
+    "dateTime": "2026-08-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 165.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7715740682726f789d9baf6d",
+    "dateTime": "2026-08-07T12:00:00+07:00",
+    "vendor": "MRT / BEM",
+    "description": "MISC DR - DEBIT CARD / MRT-BEM Bangkok TH",
+    "currency": "THB",
+    "amount": 20.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "8bb5838cdc61cdd201bd0c9d",
+    "dateTime": "2026-08-07T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 445.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c37b178056a1608239508541",
+    "dateTime": "2026-08-07T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 155.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "23e2763c5dd9df03181d978c",
+    "dateTime": "2026-08-07T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 30.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "f5b1079442243b475279df05",
+    "dateTime": "2026-08-07T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "8bfe11793b800dd0648b6b5b",
+    "dateTime": "2026-08-07T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 31.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7afc7a499ae570176b838c63",
+    "dateTime": "2026-08-07T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 1861.07,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "5e9bffc975bbcd25f41f42e0",
+    "dateTime": "2026-08-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 112.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "69739299b17bff3596d479c7",
+    "dateTime": "2026-08-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 16.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0e73dc7deefb7d0ba85a9ef4",
+    "dateTime": "2026-08-08T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 49000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "6306cde8e79107919b1b6ee2",
+    "dateTime": "2026-08-08T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 537.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9f0cbac32cf05c8868a1f484",
+    "dateTime": "2026-08-08T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 9.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "d325340f88cd3fbc3efcce6a",
+    "dateTime": "2026-08-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 366.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cb062744a9f43d9c18b53d33",
+    "dateTime": "2026-08-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 392.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "a4fb904e93e118433ca7733b",
+    "dateTime": "2026-08-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 131.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c3664f4f6e742150bca2a698",
+    "dateTime": "2026-08-09T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 196.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "82a227caebf78981f9b5e892",
+    "dateTime": "2026-08-09T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 955.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cfe6c8b2ea986dfaa81ec586",
+    "dateTime": "2026-08-09T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 36.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c1ba583bd6c9ad3f8b66e423",
+    "dateTime": "2026-08-09T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 688.55,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c96a8dd35d21ce35eb825d90",
+    "dateTime": "2026-08-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 125.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "274cc38603aca023b3c290fa",
+    "dateTime": "2026-08-10T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC3 / 01 Salary wage pen / CITI 00551797007 Agoda Services C",
+    "currency": "THB",
+    "amount": 247041.67,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "51e82614ce525db9ca11c4d3",
+    "dateTime": "2026-08-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 26.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "faf0e6574a762b8fa9909aa8",
+    "dateTime": "2026-08-10T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "FUNDS TRF / dBK-Transfer",
+    "currency": "THB",
+    "amount": 40000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "b38ddfa6dc3f9a6945782e12",
+    "dateTime": "2026-08-10T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 160.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3e3c7bf3249043ac7858ecdd",
+    "dateTime": "2026-08-10T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 210.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c8b87a1f56216e6e0bf6b233",
+    "dateTime": "2026-08-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 77.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cd7232782d54c7932360879f",
+    "dateTime": "2026-08-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 115.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ceae08064ce1a3b3b1eb7c39",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "MRT / BEM",
+    "description": "MISC DR - DEBIT CARD / MRT-BEM Bangkok TH",
+    "currency": "THB",
+    "amount": 20.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "79c66deb0d1bcd7c464cb0c4",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 165.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1d4ca098981438b9d1905b0d",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 41.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0fd4ab7092e08faf57074d72",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "FUNDS TRF / dBK-Transfer",
+    "currency": "THB",
+    "amount": 40000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "53d020fffbb78e68b305288b",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 85.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "339a5ff5be4a056587e1b01e",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 115.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7c60ac24c9bd8715c8beba3b",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 77.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "06665600115a4b0fba25462b",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 397.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "864273ee37c542a6496e4070",
+    "dateTime": "2026-08-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 146.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e5500137b822d3f84de47bb6",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 334.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "bde42621cd9eb882969e256a",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 20.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fbf380446f25bf733ab541dd",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - BANGNA SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 557.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "bd0e4ef82e89f3fbcf442508",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "FUNDS TRF / dBK-Transfer",
+    "currency": "THB",
+    "amount": 20000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "8a8c2baf8aea123e574644ac",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - BANGNA SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 1600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ba8d26a39b077ff2ad963e71",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "KSHER PAYMENT SERVIC",
+    "description": "CA TRF OUT PROMPTPAY / KSHER PAYMENT SERVIC",
+    "currency": "THB",
+    "amount": 69.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e35c098cad3cc634d804fca3",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 556.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "33a97549c3108cc207d5e912",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 119.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9466feb692bef01e01cf2cf4",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "Skechers(00806)-Mega Bangsamutprakan Th",
+    "description": "MISC DR - DEBIT CARD / SKECHERS(00806)-MEGA / BANGSAMUTPRAKAN TH",
+    "currency": "THB",
+    "amount": 2166.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "94865fef3a8d71060da1becd",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "NTT DATA Digital Pay",
+    "description": "CA TRF OUT PROMPTPAY / NTT DATA Digital Pay",
+    "currency": "THB",
+    "amount": 99.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "a496833ea61ffd19a4a45c3a",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "Ntt*Long John Silvers Megbangkok Th",
+    "description": "MISC DR - DEBIT CARD / NTT*LONG JOHN SILVERS / MEGBANGKOK TH",
+    "currency": "THB",
+    "amount": 288.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e251e85b2f0c13b8ede4f1ab",
+    "dateTime": "2026-08-12T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 371.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "eeabb25fbfd2142fade395d2",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 198.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "95f56a762787c6731a003cde",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 3900.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "49f880ba4f1cf1f6b021cf01",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 290.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "64c5ebe69c5c2fd87e44fed1",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 1795.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cf5e7888dd3ee7963a9a8608",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 2312.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "6fefc0e1045b543d96ceb877",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 5361.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "bbb4e33c06ba3fd8db6418d0",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "M-World Logistics-Emspherbangkok Th",
+    "description": "MISC DR - DEBIT CARD / M-WORLD / LOGISTICS-EMSPHERBANGKOK TH",
+    "currency": "THB",
+    "amount": 709.3,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1cff83bea08f9103ad97e9c4",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "M-World Logistics-Emspherbangkok Th",
+    "description": "MISC DR - DEBIT CARD / M-WORLD / LOGISTICS-EMSPHERBANGKOK TH",
+    "currency": "THB",
+    "amount": 290.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9ff473ab8b5b3fbf16027383",
+    "dateTime": "2026-08-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 234.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "01f3ddc57a0546393f342d77",
+    "dateTime": "2026-08-14T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 309.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "bed2459cff95f23b294c3118",
+    "dateTime": "2026-08-14T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 166.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3d3f2d83b9a703d89364526a",
+    "dateTime": "2026-08-14T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 1675.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "98e026b34ffb38852d760d37",
+    "dateTime": "2026-08-14T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 51.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "5a612574efb5fe2243633c23",
+    "dateTime": "2026-08-14T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 420.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "077bcf9dd8155797084a06ab",
+    "dateTime": "2026-08-15T12:00:00+07:00",
+    "vendor": "2c2p(Thailand)",
+    "description": "CA TRF OUT PROMPTPAY / 2c2p(Thailand)",
+    "currency": "THB",
+    "amount": 2524.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fd347680dc65326fe560b805",
+    "dateTime": "2026-08-15T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 131.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e2cb17f0af45388e02990130",
+    "dateTime": "2026-08-15T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 249.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "05e19ae0a8ca76e546578895",
+    "dateTime": "2026-08-15T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 45000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "db9f1c3ed321a9ec9f33b017",
+    "dateTime": "2026-08-15T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 440.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "70db594c440ca5bfb9670147",
+    "dateTime": "2026-08-15T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 53000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3bc8f508894cd0b0c6a42bf6",
+    "dateTime": "2026-08-15T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 533.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "d1482908d9ae04bff31f87a2",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 414.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fbd04bbb3bc9418249e35038",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 9.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "70a54a3113b75ee08b36d5d2",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 2355.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "92ce490ad5c0ab8c955abd5d",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 12.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "22dd814bec14e625d10d0eb7",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 130.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fd698eefba45176314aada95",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 1317.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c6cc814662e5cfc60cee9e0b",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 478.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "28e76ac6dae9e6ab21909011",
+    "dateTime": "2026-08-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 2.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0244cb897a4ef81360f72c11",
+    "dateTime": "2026-08-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 575.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0ac50fc3f3c366215291c6ed",
+    "dateTime": "2026-08-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 286.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1de48861ec209d11f1f263c4",
+    "dateTime": "2026-08-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 145.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "5cb77400d70362a4ce282171",
+    "dateTime": "2026-08-17T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC2 / 04 Goods services / HSBC 02200277980 AGODA SERVICES C",
+    "currency": "THB",
+    "amount": 9241.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7ea67333688deffee66061bc",
+    "dateTime": "2026-08-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 371.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "153ae99f0e440b9429ab1587",
+    "dateTime": "2026-08-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 198.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "6933fc0819511d7b403071e6",
+    "dateTime": "2026-08-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 133.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "254d38bcd200963e83c00103",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "TRF DEP SATM",
+    "currency": "THB",
+    "amount": 100000.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "15b172c3aaf2a96fee86d9cc",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 100000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "87c69ed3b20900084e64125d",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "TRF DEP SATM",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cbca04afd54cf7286a75ffcb",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "Deposit / transfer in",
+    "description": "TRF DEP SATM",
+    "currency": "THB",
+    "amount": 39900.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0a898f93dd162e59f971656e",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC2 / 04 Goods services / HSBC 02200277980 AGODA SERVICES C",
+    "currency": "THB",
+    "amount": 4789.68,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0a177ea4a659e37506673eeb",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 30.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "f7424a030e666b487b2aeb78",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 454.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3b683d987732999f10a39300",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 12.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7f0dd63658fb99fa125c87c8",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 2000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fab556de0ed3199d547ff52a",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 540.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1a5a848a34222f2c6ab9b337",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 318.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fc4f140b7e43298a85eda0bd",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 138.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "dc4b2880fcd93caf80fa13f7",
+    "dateTime": "2026-08-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c3f3497444ddd03e5ca352e1",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 49.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "611f2bb0bd5477a836138376",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 27.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1cf6ffa716b6a5924eaa9c94",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "ATM cash withdrawal",
+    "description": "CASH WD SATM",
+    "currency": "THB",
+    "amount": 5000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "59d621c596b2c605c9bf9fdc",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC2 / 04 Goods services / HSBC 02200277980 AGODA SERVICES C",
+    "currency": "THB",
+    "amount": 34732.32,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1b19a429886e12c2d2b3477d",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 80.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1d5c007d795640bf25fb1e38",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 109700.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1bc25267693bf1422b5f0808",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 110.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "27bdca7ede52c027507b4c58",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 155.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "8f5f0b90d5cc889e490c7301",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 68.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1f7758b14995e9062819ed16",
+    "dateTime": "2026-08-19T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 380.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ecbb848bcaa361a3b2e3a61c",
+    "dateTime": "2026-08-20T12:00:00+07:00",
+    "vendor": "2c2p(Thailand)",
+    "description": "CA TRF OUT PROMPTPAY / 2c2p(Thailand)",
+    "currency": "THB",
+    "amount": 3478.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "35109ffd6e3984de705272b9",
+    "dateTime": "2026-08-20T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 329.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "768de27c7a23f3183cc33f03",
+    "dateTime": "2026-08-21T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 80.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "33a8ee15e4a199bd9f992ff4",
+    "dateTime": "2026-08-21T12:00:00+07:00",
+    "vendor": "LINE Pay",
+    "description": "CA TRF OUT PROMPTPAY / LinePay(*)",
+    "currency": "THB",
+    "amount": 795.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e04eff191f738c4fde86ad42",
+    "dateTime": "2026-08-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 689.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "a21a61e66a5c235ee7106efc",
+    "dateTime": "2026-08-21T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 8800.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "2adf38e8e944e09512416f20",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 200.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "360eea5ff23d0726d5e881f7",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "YOGURTLAND",
+    "description": "CA TRF OUT PROMPTPAY / YOGURTLAND",
+    "currency": "THB",
+    "amount": 268.8,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "b2d6089ca71ac383b52bea1e",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / CENTRAL DEPT.(CENTRAL / WORBANGKOK TH",
+    "currency": "THB",
+    "amount": 3417.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9133268acb3845bc25f9fcef",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / CENTRAL DEPT.(CENTRAL / WORBANGKOK TH",
+    "currency": "THB",
+    "amount": 1750.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c489915de5e28de116c9205b",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 1318.24,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "322ceff223b1b3b04537443f",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 1460.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "f96ac1ded4f3db212e908274",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 192.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "f0cce51d673c390d2770e0e0",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 144.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "afd1bde57689f0a5d80e61e6",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 900.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "537cd0c190c1547f236ceade",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 466.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "46023c51a4f0e49479a455fb",
+    "dateTime": "2026-08-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e7828e1d1a51713183e1c80e",
+    "dateTime": "2026-08-23T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / BTASKEE BANGKOK TH",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "787429301fc9b4cd7e7a4fdf",
+    "dateTime": "2026-08-23T12:00:00+07:00",
+    "vendor": "OFFICEMATE (THAI)",
+    "description": "CA TRF OUT PROMPTPAY / OFFICEMATE (THAI)",
+    "currency": "THB",
+    "amount": 163.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c2286852c24322c4adfeac7d",
+    "dateTime": "2026-08-23T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 250.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "80c9bd88afbc479ada362f7b",
+    "dateTime": "2026-08-23T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 2200.5,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "e1b8ad7a436ee3b7392e26e8",
+    "dateTime": "2026-08-23T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 60.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7f4c297d81961fd6c2e09899",
+    "dateTime": "2026-08-23T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3d570c039e2074d2361a933d",
+    "dateTime": "2026-08-24T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 30.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9a1e5b0c62d47eccefb0bc60",
+    "dateTime": "2026-08-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 47.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "b2f4af395f05109d62511594",
+    "dateTime": "2026-08-24T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 180.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "565e49ffeabfed427ba4fab1",
+    "dateTime": "2026-08-24T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 120.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "815165a1702d0c01764055b9",
+    "dateTime": "2026-08-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 68.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9d0434aa0ad4390551fb015f",
+    "dateTime": "2026-08-25T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 8800.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "afa3f9b7abbafbad06e58c18",
+    "dateTime": "2026-08-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 47.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "dea2a245cf83331e58d03228",
+    "dateTime": "2026-08-25T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 70.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "92f254f99fa5c2ec21a48d98",
+    "dateTime": "2026-08-25T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 69.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "737ca088acf541479423f6e7",
+    "dateTime": "2026-08-25T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0aa0416f15726cf0cc84a54f",
+    "dateTime": "2026-08-25T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 170.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "abb39ed1aa018f05e06a0bbe",
+    "dateTime": "2026-08-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 75.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "012eddbcafb57a087f886dd3",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "ISF FOODS CO.,LTD.",
+    "description": "CA TRF OUT PROMPTPAY / ISF FOODS CO.,LTD.",
+    "currency": "THB",
+    "amount": 160.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9188a58618489eb97e7e6de6",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 49.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9eef3d5fa95e7a2b0cdbb3af",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 20.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "594b894172a1c34cafc1d555",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 218.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ba35179e45445d57393ea147",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 111.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "2b32d19b670f03fdd86ca1fd",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 40.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fa6f9ca92d7df1e3f44ee9c6",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 18.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "072d60de47eb80eb83045818",
+    "dateTime": "2026-08-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 404.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1d7f876823417eb0bcb868f3",
+    "dateTime": "2026-08-27T12:00:00+07:00",
+    "vendor": "ISF FOODS CO.,LTD.",
+    "description": "CA TRF OUT PROMPTPAY / ISF FOODS CO.,LTD.",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "919bbc4ca4360c3d0e6175af",
+    "dateTime": "2026-08-27T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 544.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "83cbebee7c5aa6f09fa9f81e",
+    "dateTime": "2026-08-27T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC2 / 04 Goods services / HSBC 02200277980 AGODA SERVICES C",
+    "currency": "THB",
+    "amount": 5194.21,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "72634d428b168ea22edf7bb6",
+    "dateTime": "2026-08-27T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 442.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "89f8d51cd3cf1c9a8418b738",
+    "dateTime": "2026-08-28T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC3 / 01 Salary wage pen / CITI 00551797007 Agoda Services C",
+    "currency": "THB",
+    "amount": 225125.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "1c966362159b59644336adbf",
+    "dateTime": "2026-08-28T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / BTASKEE BANGKOK TH",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3e4d45a5f270a86ae19debb1",
+    "dateTime": "2026-08-28T12:00:00+07:00",
+    "vendor": "LINE Pay",
+    "description": "CA TRF OUT PROMPTPAY / LinePay(*)",
+    "currency": "THB",
+    "amount": 585.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c18eed6b924e0270c4b9adb1",
+    "dateTime": "2026-08-28T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 875.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "8dc252b54a9362e9e8f59478",
+    "dateTime": "2026-08-28T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 597.89,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "8f6a66f7b72241dc16c77ca5",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 989.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "b4b7db203ba03ee599ad720c",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / BIG C -RAMA 4 BANGKOK TH",
+    "currency": "THB",
+    "amount": 2425.5,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "056b2def10f79aa119ab97c2",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 70.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "db0c483d95177bf9282b0ae5",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 30.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "21d10b679345b0a5ff45d3cb",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 250.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "2997f1056b1f8a94cb8f9efc",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 82.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ac6a274e9f3c15ee97653792",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 279.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "9b13b607a595ae7b45015090",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 2507.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "20701a46c50a7480e71c06d7",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / H&M CENTRAL WORLD BANGKOK",
+    "currency": "THB",
+    "amount": 528.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7a74c57075b86285080fd2b3",
+    "dateTime": "2026-08-29T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 188.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "5721195d3cbe2edfe0aada21",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 190.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "c2daa7243a7a455fdde87c22",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 80.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "92bdc0b71060c516cf60e13a",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "468ca17c6cf7ba6f2a525c87",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "0d71ee905e799f0ee845f8fe",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 40.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "7beb3a1018094615132df4dc",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / BTASKEE BANGKOK TH",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "266a58f0c102a151e6779897",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 139.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "6bc70295e3185918419b2772",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 2565.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "51fa5ef4085550256f4bdaab",
+    "dateTime": "2026-08-30T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "cebe1763e2148ff3854d774c",
+    "dateTime": "2026-08-31T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 40000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "f35f61dbe5a2f4c9854f435b",
+    "dateTime": "2026-08-31T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "ab3d8c970180f08f9ddefb66",
+    "dateTime": "2026-08-31T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 55.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "fc91150e016c82ee9bef4574",
+    "dateTime": "2026-08-31T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 545.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "17f6e4d2cce6404dfacf1b66",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 356.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "3d2132355e1b11e7d2faee66",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 7.5,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e77c1eb7a6baed3c0d4451db",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Interest",
+    "description": "BONUS INTEREST",
+    "currency": "THB",
+    "amount": 52.84,
+    "direction": "credit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "235bda643be23dca3d8f5dc8",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 72.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "62609374b6057d8fbc2f495b",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Withholding tax",
+    "description": "WITHHOLD TAX DEBIT",
+    "currency": "THB",
+    "amount": 7.92,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "cd401eee5dc6ab6407a4ee8a",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "SCB Manee Shop",
+    "description": "CA TRF OUT PROMPTPAY / SCB Manee Shop (*)",
+    "currency": "THB",
+    "amount": 95.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ecebe3c58ea202e1f78a7ad4",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Credit adjustment",
+    "description": "CREDIT ADJ",
+    "currency": "THB",
+    "amount": 60.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "4e340acfbb19aab96288813c",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 130.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "234d2a79dc9215e8fed57370",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 405.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e1a225f964d77cd1e14773a6",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 415.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "da5410341f16f31eb019b796",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 15.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "82c440bf1de5c29162a06fa2",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Interest",
+    "description": "INTEREST CREDIT",
+    "currency": "THB",
+    "amount": 52.87,
+    "direction": "credit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "3b40e7f87288d67fe8479b11",
+    "dateTime": "2026-09-01T12:00:00+07:00",
+    "vendor": "Withholding tax",
+    "description": "WITHHOLDING TAX DR",
+    "currency": "THB",
+    "amount": 7.93,
+    "direction": "debit",
+    "sourceFile": "eStatements-3.pdf"
+  },
+  {
+    "id": "dc897e7f2255e7c94c86f746",
+    "dateTime": "2026-09-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 49.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "2bf00a3fc4e4a3ad5443ae99",
+    "dateTime": "2026-09-02T12:00:00+07:00",
+    "vendor": "KINNIE OBB4",
+    "description": "CA TRF OUT PROMPTPAY / KINNIE OBB4",
+    "currency": "THB",
+    "amount": 90.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0297a5be77e7e6670aafa839",
+    "dateTime": "2026-09-02T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 60.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "8176cdbc087f5da182e3dc1c",
+    "dateTime": "2026-09-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 119.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "55264cae86812628ef96d7e9",
+    "dateTime": "2026-09-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 67.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0fa0a5eee3f853f35eab0350",
+    "dateTime": "2026-09-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 393.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "d1c0682129201763f67932b4",
+    "dateTime": "2026-09-03T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 361.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "17e4c836c47ccc455f65817c",
+    "dateTime": "2026-09-04T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / BTASKEE BANGKOK TH",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b21ba9bc66c48f1faccc9e56",
+    "dateTime": "2026-09-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 273.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "d6db48fbad313e0165f40aa0",
+    "dateTime": "2026-09-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 115.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "781dec1a2898b5f9bdb263d3",
+    "dateTime": "2026-09-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 135.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "15405e2af909ac91f6b532a6",
+    "dateTime": "2026-09-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 182.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a8aaa0f7a08f3a71efdebc0b",
+    "dateTime": "2026-09-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 324.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "af2cf2d040ade4c1fd06f373",
+    "dateTime": "2026-09-04T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 360.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b5cdd2995e13e66dea1adddc",
+    "dateTime": "2026-09-05T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 70.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "94685c3409002cf6da844024",
+    "dateTime": "2026-09-05T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / POWERBUY-CENTRAL WORLD / BANGKOK TH",
+    "currency": "THB",
+    "amount": 2790.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "fe156e78b6909564e45efdd4",
+    "dateTime": "2026-09-05T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 1528.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "9d3bd1a75f3c2c9c0255e5f7",
+    "dateTime": "2026-09-05T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / MJT-CENTRAL WORLD / FLAGSHIBANGKOK TH",
+    "currency": "THB",
+    "amount": 828.5,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "8c9134070404ed7f9ba97059",
+    "dateTime": "2026-09-05T12:00:00+07:00",
+    "vendor": "Sunmoulin Royal-C.World",
+    "description": "MISC DR - DEBIT CARD / SUNMOULIN ROYAL-C.WORLD / BANGKOK TH",
+    "currency": "THB",
+    "amount": 284.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a27d1b4d4c44f7b03cdc32b2",
+    "dateTime": "2026-09-05T12:00:00+07:00",
+    "vendor": "Laem Charoen(C004)-C.Worlbangkok",
+    "description": "MISC DR - DEBIT CARD / LAEM / CHAROEN(C004)-C.WORLBANGKOK",
+    "currency": "THB",
+    "amount": 525.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "c53d7292ce0ec6f3dff51995",
+    "dateTime": "2026-09-05T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 258.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "89a2771bd8d965c8bc073dca",
+    "dateTime": "2026-09-06T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 11.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "8a93be14537c9d29127da415",
+    "dateTime": "2026-09-06T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / BIG C -RAMA 4 BANGKOK TH",
+    "currency": "THB",
+    "amount": 3011.25,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ddb85a9bcb5364dba7ed6a22",
+    "dateTime": "2026-09-06T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / BIG C -RAMA 4 BANGKOK TH",
+    "currency": "THB",
+    "amount": 55.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "eb9b5f7b989d3422cda86ad3",
+    "dateTime": "2026-09-06T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "2939e58cbe9824bc5b860d20",
+    "dateTime": "2026-09-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 695.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1c028ad0e918864f7b488966",
+    "dateTime": "2026-09-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 110.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "dd04327022496c703f10a162",
+    "dateTime": "2026-09-07T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 84.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "267f60de866ea4c235154baa",
+    "dateTime": "2026-09-07T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "8e98d9c1a27e72711b29ec48",
+    "dateTime": "2026-09-07T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 210.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "3d8447b35ec069c841c4d60b",
+    "dateTime": "2026-09-07T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 59.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ad0ce01a18ed558be9a571e1",
+    "dateTime": "2026-09-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 44.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "5ea5b15f63ee0224282ea291",
+    "dateTime": "2026-09-08T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 115.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "9d6a8ba2b0a84882ba55b8b3",
+    "dateTime": "2026-09-08T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 60.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "576597b4127f18799197e4b6",
+    "dateTime": "2026-09-08T12:00:00+07:00",
+    "vendor": "Credit adjustment",
+    "description": "CREDIT ADJ",
+    "currency": "THB",
+    "amount": 570.0,
+    "direction": "credit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "4be875fe36cd6cb6b4852030",
+    "dateTime": "2026-09-08T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 185.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "5c2f39590408a7bbcd069f9b",
+    "dateTime": "2026-09-08T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 120.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "33d4d143c6691444727a3744",
+    "dateTime": "2026-09-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 59.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "c1fb0bbe62d570f5cf14fd62",
+    "dateTime": "2026-09-09T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "f1725b72f2c3c67035d88b12",
+    "dateTime": "2026-09-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 88.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "cb4da9137876cce252e640f2",
+    "dateTime": "2026-09-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 10.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0228b4620a386c6a39f2133e",
+    "dateTime": "2026-09-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 174.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "c51c368f65d591debc0bb49a",
+    "dateTime": "2026-09-10T12:00:00+07:00",
+    "vendor": "ISF FOODS CO.,LTD.",
+    "description": "CA TRF OUT PROMPTPAY / ISF FOODS CO.,LTD.",
+    "currency": "THB",
+    "amount": 280.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b7df687baf04647286bd3a9e",
+    "dateTime": "2026-09-10T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / BTASKEE BANGKOK TH",
+    "currency": "THB",
+    "amount": 700.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0b936fc13cb56b0aa90bbcef",
+    "dateTime": "2026-09-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 624.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e370554218ef662112f24a83",
+    "dateTime": "2026-09-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 131.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "c6b9d69a3716e83d2d9da8d1",
+    "dateTime": "2026-09-10T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 18.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "4bf2980dce0024fdb82ba757",
+    "dateTime": "2026-09-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 396.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "d514a06524a53b229c9f6dbb",
+    "dateTime": "2026-09-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 45.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a615d6233ee624c1de465267",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / BTASKEE BANGKOK TH",
+    "currency": "THB",
+    "amount": 700.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1044cf115cfa36eb39b1524d",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Trip.com",
+    "description": "CA TRF OUT PROMPTPAY / 2C2P_TRIP.COM",
+    "currency": "THB",
+    "amount": 20060.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0fb20b70afa1c66f9a6c7040",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Agoda (2C2P)",
+    "description": "CA TRF OUT PROMPTPAY / 2C2P AGODA",
+    "currency": "THB",
+    "amount": 12755.15,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a99fcdc7be6e02b8c4ac50b9",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 158.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "317050b8c1e3a6517c7877cd",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / BTASKEE BANGKOK TH",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "56ac9a6aced93def4cd65f25",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 479.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "5650156788460ffff96bd6c9",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 140.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a33f6c0924d9c2e91c988a89",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Mcd-00300Donmueang Inter",
+    "description": "MISC DR - DEBIT CARD / MCD-00300DONMUEANG INTER / BANGKOK TH",
+    "currency": "THB",
+    "amount": 704.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "d4780d945ab02cbb82ee4fa3",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 59.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b9cc4b04875cde9c3912138b",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 89.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "120b36588d90f7ce2b28835a",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 90.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "92a78ede9b46c38f693dcafd",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / Grab* A-9QRNBM7GWARUAV PetalingJaya / MYS",
+    "currency": "THB",
+    "amount": 1544.65,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "42383c864b0a3c498fc0577c",
+    "dateTime": "2026-09-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / GRAB RIDES-EC PETALING JAYA / MYS",
+    "currency": "THB",
+    "amount": 77.93,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "5e521f5186586dcffaa6c517",
+    "dateTime": "2026-09-12T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / GRAB-EC PETALING JAYA MYS",
+    "currency": "THB",
+    "amount": 310.42,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e16db67661f7519e941aa788",
+    "dateTime": "2026-09-12T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / Grab* A-9QVEU75GWQV7AV PetalingJaya / MYS",
+    "currency": "THB",
+    "amount": 480.64,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "12616656b89b4b74d635e6ac",
+    "dateTime": "2026-09-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / GRAB RIDES-EC PETALING JAYA / MYS",
+    "currency": "THB",
+    "amount": 794.58,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "d5afbda87fe1f914114fb087",
+    "dateTime": "2026-09-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / GRAB RIDES-EC PETALING JAYA / MYS",
+    "currency": "THB",
+    "amount": 77.98,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "cc884803bb1a6f94c9198c9c",
+    "dateTime": "2026-09-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 466.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "be072799c1a7d0b3d99e60b7",
+    "dateTime": "2026-09-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 318.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "4bc9c4ae3db2a97b34a9dcdf",
+    "dateTime": "2026-09-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 140.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "f2cc43191aee738d1126a3b1",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "MPAY",
+    "description": "CA TRF OUT PROMPTPAY / MPAY",
+    "currency": "THB",
+    "amount": 967.37,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1f6d63043fe33d292d747da6",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 47.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "4471f825118599d369ff02ea",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "fbe5af0d3746a556e6a56710",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "OPN*True iService",
+    "description": "MISC DR - DEBIT CARD / OPN*True iService BANGKOK TH",
+    "currency": "THB",
+    "amount": 1.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "02b3eda2f26baa0d70ec080b",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "OPN*TrueiService Pay",
+    "description": "MISC DR - DEBIT CARD / OPN*TrueiService Pay BANGKOK TH",
+    "currency": "THB",
+    "amount": 661.6,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "48099b240783ccc22dc9383f",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 210.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "edad08836cd3152b92da3a98",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 120.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "132d86523b15642cb68910dd",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 63.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "606b5d589b9f9d400f6cdb04",
+    "dateTime": "2026-09-14T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 167.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "2ed2fe9041fe6edf88dbaa92",
+    "dateTime": "2026-09-15T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 93.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "77f222a868fc76277e7b4ac8",
+    "dateTime": "2026-09-15T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / BIG C -RAMA 4 BANGKOK TH",
+    "currency": "THB",
+    "amount": 1629.75,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b4a885cdd938e0cf203f45de",
+    "dateTime": "2026-09-15T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "544eb0d0d89622a31b51db6c",
+    "dateTime": "2026-09-15T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 49000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "488c477ace08433fe4f851ea",
+    "dateTime": "2026-09-15T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 70.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "36b5e665f25d8d737e065762",
+    "dateTime": "2026-09-15T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 170.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "5b9f2e1906984d140d70546b",
+    "dateTime": "2026-09-15T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 95.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a1cd3b254bb2ab472bb944c5",
+    "dateTime": "2026-09-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 49.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ad652c39e8e71605bfc091fa",
+    "dateTime": "2026-09-16T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 885.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e9b226bc5599686ccb403b74",
+    "dateTime": "2026-09-16T12:00:00+07:00",
+    "vendor": "Ca Trf In Promptpay",
+    "description": "CA TRF IN PROMPTPAY",
+    "currency": "THB",
+    "amount": 190.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1c24207b21f5dbe3e5898a4a",
+    "dateTime": "2026-09-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "13b7477319c211a079174848",
+    "dateTime": "2026-09-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 470.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "44d22864fd17a148eb00693d",
+    "dateTime": "2026-09-16T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 114.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "902a76048a3ed7256092d6f5",
+    "dateTime": "2026-09-17T12:00:00+07:00",
+    "vendor": "METROPOLITAN ELECTRI",
+    "description": "CA TRF OUT PROMPTPAY / METROPOLITAN ELECTRI",
+    "currency": "THB",
+    "amount": 2688.25,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1874c56155b2241a17798f06",
+    "dateTime": "2026-09-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 234.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "adbd444c2663fa439aafdcec",
+    "dateTime": "2026-09-17T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 18.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "8a00b7281a431a496e80e060",
+    "dateTime": "2026-09-17T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 1200.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "4610f2c2a09519752c3587d1",
+    "dateTime": "2026-09-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 307.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "66e70bbb76c22dd2cd7c4d36",
+    "dateTime": "2026-09-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 301.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "c97871e06a494ee4fdd4f9e2",
+    "dateTime": "2026-09-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 350.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "371d00c3bf854d5d8eef4358",
+    "dateTime": "2026-09-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 175.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "7442c6feefc7f9a551514550",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 12.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "74e1522eaa06b2990b4a0065",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 712.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "c337c26202d337cbcda48d6b",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 69.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "6bbd27dd163f0e581e53b45a",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 427.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "af727c6d258754bb98f2f271",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 459.03,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1a76d226bc95cb23f61bc620",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / EMQUARTIER-GOURMET / MARKETBANGKOK TH",
+    "currency": "THB",
+    "amount": 1746.59,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a6999cab2e97ca6cc44eb825",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 69.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "72abe3966a13eff6e90d21e1",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / MJT-EMQUARTIER BANGKOK TH",
+    "currency": "THB",
+    "amount": 2260.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0b3b9a342a0e2f34d5645525",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 144.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "2447c1777b9563389feaca63",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 292.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "154394c72b09f02ceec4be59",
+    "dateTime": "2026-09-19T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 18.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "8d8e364acf26b184135fb33a",
+    "dateTime": "2026-09-20T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 180.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "09e695b2935815839d122d44",
+    "dateTime": "2026-09-20T12:00:00+07:00",
+    "vendor": "LA VANILLE CO.,LTD. REF001",
+    "description": "CA TRF OUT PROMPTPAY / LA VANILLE CO.,LTD. / REF001",
+    "currency": "THB",
+    "amount": 285.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "66289f2dc48d7c4258fec8f8",
+    "dateTime": "2026-09-20T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ad7f3d9ee9d3eefbd136bf21",
+    "dateTime": "2026-09-20T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 400.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "3cd07d650a6143719a5f14e7",
+    "dateTime": "2026-09-21T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "75f7746522efa1eb98921387",
+    "dateTime": "2026-09-21T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "66470946386abbdf0ea110e2",
+    "dateTime": "2026-09-21T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 240.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a946eb842c4a2c0288111b62",
+    "dateTime": "2026-09-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 63.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "45028167fa240e439aada8a4",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 280.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "5df4a76d7c7f02d7a6620b2f",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 192.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e091d406c797232093d08713",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "96a4676681392aaa771bfb38",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "8039129f3cb3a3857293bdf2",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 115.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "3b6de46bf12fefa5ba09a479",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 80.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ea823aa2dc25c7b430f4d7f1",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 63.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1a23d4e6c8239df9e515b74f",
+    "dateTime": "2026-09-22T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 10.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "9ded51d171e9ed6383bba526",
+    "dateTime": "2026-09-23T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 49.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0e0911de8e4df0625736acf6",
+    "dateTime": "2026-09-23T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 80.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "6ea7edb4c55974b64c89a91b",
+    "dateTime": "2026-09-23T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 59.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "22222a40870b843607bf4ede",
+    "dateTime": "2026-09-23T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 495.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "d89ca7e5b7680237abad0410",
+    "dateTime": "2026-09-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 203.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "958337cdf9381d0593298b89",
+    "dateTime": "2026-09-24T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 550.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "bae49afc4aa6cbf62f8da9af",
+    "dateTime": "2026-09-24T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 55.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e919ea2649d70daf99ffb2a4",
+    "dateTime": "2026-09-25T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 300.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e1c00b570e7244ec496993ae",
+    "dateTime": "2026-09-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 191.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "35ab49000883b91f95f20407",
+    "dateTime": "2026-09-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 267.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "7dabe186fbcd57b97a3089fe",
+    "dateTime": "2026-09-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "69fc17a9162bc387101fa4fa",
+    "dateTime": "2026-09-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 5.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "60d70bb8607680eb45f44394",
+    "dateTime": "2026-09-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 713.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ced3fc3563a063825658da26",
+    "dateTime": "2026-09-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 253.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "a76d49bdb733d61c4b904c13",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 40.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "140c2e0a493b9dad42f20c3c",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 24.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0425a916268b57e75d42467d",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 406.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "6ee8a79653b1587d9f2010c6",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 7706.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1d47ad092e044d3fed25bcb8",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 12.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b3a2547b0fd864fde50f70f6",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 38.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "82900603f2e04d4781afb78f",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 89.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "53ae8e06d65993980eea4838",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "ATM cash withdrawal",
+    "description": "CASH WD SATM",
+    "currency": "THB",
+    "amount": 2000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "390b4262202497070564eaa2",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / EMQUARTIER-GOURMET / MARKETBANGKOK TH",
+    "currency": "THB",
+    "amount": 2603.72,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "08bedf13f5761a069ca4d8a0",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "6d5c85f812a38441811f0204",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 150.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "eaa7a93067cc5cf4d4bee866",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 124.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "e80ff2968d8b7480252e4846",
+    "dateTime": "2026-09-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 159.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "5578a6dcf3a4f1d23b185f73",
+    "dateTime": "2026-09-27T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 750.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1fac77c6ac2409b1d5c68745",
+    "dateTime": "2026-09-27T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 476.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "aac9c77ab1943fccdf9987f9",
+    "dateTime": "2026-09-28T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 159.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "ab00726215a5f9ca6e6bac71",
+    "dateTime": "2026-09-28T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 369.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "36b49df310dc8450579b97bb",
+    "dateTime": "2026-09-28T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 439.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0470be14bd4e25996dc6e2ac",
+    "dateTime": "2026-09-29T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC3 / 01 Salary wage pen / CITI 00551797007 Agoda Services C",
+    "currency": "THB",
+    "amount": 166617.3,
+    "direction": "credit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b32f4cb137fb9c8e1a2b73fa",
+    "dateTime": "2026-09-29T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 164.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "1b6ee102bb1ea52c9ebf3eb1",
+    "dateTime": "2026-09-29T12:00:00+07:00",
+    "vendor": "PAYMENT BY QR",
+    "description": "CA TRF OUT PROMPTPAY / PAYMENT BY QR",
+    "currency": "THB",
+    "amount": 45.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "4f7108ac83c27714554e201e",
+    "dateTime": "2026-09-29T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 206.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "cccf25f4501522a39282d9f3",
+    "dateTime": "2026-09-30T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 550.0,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "d5bad3174e3dd9717defc486",
+    "dateTime": "2026-09-30T12:00:00+07:00",
+    "vendor": "Interest",
+    "description": "INTEREST CREDIT",
+    "currency": "THB",
+    "amount": 50.84,
+    "direction": "credit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "b843afbde11f1c1d6528e80e",
+    "dateTime": "2026-09-30T12:00:00+07:00",
+    "vendor": "Withholding tax",
+    "description": "WITHHOLDING TAX DR",
+    "currency": "THB",
+    "amount": 7.62,
+    "direction": "debit",
+    "sourceFile": "eStatements-2.pdf"
+  },
+  {
+    "id": "0a54614d69f906de56b42696",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 15.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "e503e6d30fcb9f6f6b7c5b54",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 700.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "25333dee0f7ed1dfc6e6f17f",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 205.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "c668f3afac9f4991a2c2499a",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 244.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b0b51762b361c75726c6794a",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 110.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "68cf976620be5ed48d1bed18",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 1225.5,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "656c68ae65555b060ad21de0",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 250.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "46c9508008338a4e5120c16f",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 60.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "93d112d4ae3df019561e63d0",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 11.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1e287830a8e77d4fe8748683",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 108.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "06f33963daed66710cbad624",
+    "dateTime": "2026-10-01T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 575.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "86874fbb446f7b2e4c2ef7dc",
+    "dateTime": "2026-10-02T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 800.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "61fe51b236dfd58e5bee32b1",
+    "dateTime": "2026-10-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 386.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "79eef2e054fc4a5ca2eb1ede",
+    "dateTime": "2026-10-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 264.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7deda0191a70ebfbb06a420c",
+    "dateTime": "2026-10-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 120.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "fca6452d825a4f541f5154ed",
+    "dateTime": "2026-10-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 247.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "f0f66837128f1cd5395d5497",
+    "dateTime": "2026-10-02T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 461.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "83767dd81991d7e193a0e87c",
+    "dateTime": "2026-10-03T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5fc0bb4c111507f5bbdfe5a7",
+    "dateTime": "2026-10-03T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 506.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "ffff9d0f699939cd3b0e5072",
+    "dateTime": "2026-10-03T12:00:00+07:00",
+    "vendor": "LINE Pay",
+    "description": "CA TRF OUT PROMPTPAY / LinePay(*)",
+    "currency": "THB",
+    "amount": 200.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5eb54f40f3e333541e6b4ed4",
+    "dateTime": "2026-10-04T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 3106.25,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "c72ad28334ce32da033c86e4",
+    "dateTime": "2026-10-04T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 64.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "8baf0d2e64334e148a0f855b",
+    "dateTime": "2026-10-04T12:00:00+07:00",
+    "vendor": "Office Mate(Rama 4)",
+    "description": "MISC DR - DEBIT CARD / OFFICE MATE(RAMA 4) BANGKOK",
+    "currency": "THB",
+    "amount": 315.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "35e13d687da10c7c64680c62",
+    "dateTime": "2026-10-05T12:00:00+07:00",
+    "vendor": "FARE PAYMENT",
+    "description": "CA TRF OUT PROMPTPAY / FARE PAYMENT",
+    "currency": "THB",
+    "amount": 32.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5508f08e00bd49b2a427769f",
+    "dateTime": "2026-10-05T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "8c438502728b921c9f257ee6",
+    "dateTime": "2026-10-05T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 250.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "223b94ceb9b695004eab7e3b",
+    "dateTime": "2026-10-05T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 66.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "28094ff89c610de4444fcdb2",
+    "dateTime": "2026-10-05T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 513.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "aef45b3a99a45e3230f2204e",
+    "dateTime": "2026-10-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 173.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b7e72bd915cd542a96c3d89a",
+    "dateTime": "2026-10-06T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 119.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0daabe9e6f8cdf626ff804da",
+    "dateTime": "2026-10-06T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 24.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "a00ba95b37e70bfeb3cefa04",
+    "dateTime": "2026-10-06T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 66.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "3e2f458dfb19390409e75ddf",
+    "dateTime": "2026-10-07T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 284.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "fdca9d1bbaa9cea3876b232f",
+    "dateTime": "2026-10-07T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7e441f9489bffe7b1a821173",
+    "dateTime": "2026-10-07T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5fdd9a59baab5b2cad71158e",
+    "dateTime": "2026-10-07T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "81c9bf921fa0a672f904c7ea",
+    "dateTime": "2026-10-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 36.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "e84fca67759fea4df3ea8ab4",
+    "dateTime": "2026-10-08T12:00:00+07:00",
+    "vendor": "ttb(*) 0FOV",
+    "description": "CA TRF OUT PROMPTPAY / ttb(*) / 0FOV",
+    "currency": "THB",
+    "amount": 1133.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "c85c8a767e4337ad288232ce",
+    "dateTime": "2026-10-08T12:00:00+07:00",
+    "vendor": "Ca Trf In Promptpay",
+    "description": "CA TRF IN PROMPTPAY",
+    "currency": "THB",
+    "amount": 377.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "fe0ee661c46b033e1c4b7ff1",
+    "dateTime": "2026-10-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 40.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "6099b5741eb24bca8349ff12",
+    "dateTime": "2026-10-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 150.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "6484a936a659faf4cfb8167e",
+    "dateTime": "2026-10-08T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 110.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7e07bbb2ba7cca84391b3348",
+    "dateTime": "2026-10-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 313.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "619ab0b3f49d1d9c48abe656",
+    "dateTime": "2026-10-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 173.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "9475aecc30061cc82e1560cd",
+    "dateTime": "2026-10-09T12:00:00+07:00",
+    "vendor": "MPAY",
+    "description": "CA TRF OUT PROMPTPAY / MPAY",
+    "currency": "THB",
+    "amount": 975.84,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "9194b104849e29a5e89301c9",
+    "dateTime": "2026-10-09T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 522.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "67089476557e28c61156114e",
+    "dateTime": "2026-10-09T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 282.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "32a0109a50505ce8fee953d8",
+    "dateTime": "2026-10-09T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 35.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "3252cc04f30c0ede348e8e08",
+    "dateTime": "2026-10-10T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 336.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7031c2c590f732080efc4d70",
+    "dateTime": "2026-10-10T12:00:00+07:00",
+    "vendor": "Bianca Emsphere",
+    "description": "MISC DR - DEBIT CARD / BIANCA EMSPHERE BANGKOK",
+    "currency": "THB",
+    "amount": 835.67,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1ad0565cbbec232233259e77",
+    "dateTime": "2026-10-10T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / MJT-EMQUARTIER BANGKOK TH",
+    "currency": "THB",
+    "amount": 865.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1458b421197a6fc1b404770f",
+    "dateTime": "2026-10-10T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / MJT-EMQUARTIER BANGKOK TH",
+    "currency": "THB",
+    "amount": 153.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7c6368c52d4a5824ffd4aa9e",
+    "dateTime": "2026-10-10T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 217.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "88dc4dd0b0aa0d8b253d8e4b",
+    "dateTime": "2026-10-10T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "88d782c01fcdc3fb36c8a202",
+    "dateTime": "2026-10-11T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 287.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5ec8ea8e1d3e0483a3461755",
+    "dateTime": "2026-10-11T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 59.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "949625b8d4e9210001c6f5a3",
+    "dateTime": "2026-10-11T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 1150.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "d8d43d16cae0ed5602f64022",
+    "dateTime": "2026-10-11T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 12.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1ed39c8bd88761094b8d4809",
+    "dateTime": "2026-10-11T12:00:00+07:00",
+    "vendor": "Lpe*Elbasha Turkish And Lbangkok Th",
+    "description": "MISC DR - DEBIT CARD / LPE*ELBASHA TURKISH AND / LBANGKOK TH",
+    "currency": "THB",
+    "amount": 1506.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "d3ae2fb379de9603b6121fb6",
+    "dateTime": "2026-10-12T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / ASIA BOOKS-BIG C RAMA 4 BANGKOK",
+    "currency": "THB",
+    "amount": 300.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b38b329b2d212c52ac09f3db",
+    "dateTime": "2026-10-12T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / BIG C -RAMA 4 BANGKOK TH",
+    "currency": "THB",
+    "amount": 1892.5,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "47a2428893fe417001840701",
+    "dateTime": "2026-10-12T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 250.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "9ec9589e3206d9a7186ed97f",
+    "dateTime": "2026-10-12T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 255.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "2d3a2b91f4dc1b7f75c16c97",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 1940.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "73fecb0f11e4e5e4f34cc079",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "OPN*TrueiService Pay",
+    "description": "MISC DR - DEBIT CARD / OPN*TrueiService Pay BANGKOK TH",
+    "currency": "THB",
+    "amount": 640.93,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4f852e44eaacce217a0b00ca",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 180.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "37ea38405c121beaafd8dabe",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "Siam Paragon Food Hall",
+    "description": "MISC DR - DEBIT CARD / SIAM PARAGON FOOD HALL BANGKOK",
+    "currency": "THB",
+    "amount": 1076.75,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "cf640c8510cad25f05093b1d",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "Swensens-1119 Siam Paragobangkok Th",
+    "description": "MISC DR - DEBIT CARD / SWENSENS-1119 SIAM / PARAGOBANGKOK TH",
+    "currency": "THB",
+    "amount": 138.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5f1884a1f410124c8d42b7f3",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "Kinokuniya Book Stores",
+    "description": "MISC DR - DEBIT CARD / KINOKUNIYA BOOK STORES BANGKOK",
+    "currency": "THB",
+    "amount": 1048.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "aa60df0b0ab6c7d2b497a361",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "KINOKUNIYA BOOK STOR",
+    "description": "CA TRF OUT PROMPTPAY / KINOKUNIYA BOOK STOR",
+    "currency": "THB",
+    "amount": 932.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "ff4e7346b97fd2ca397e3659",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 179.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "ac9a51a10ad36a562b6286ac",
+    "dateTime": "2026-10-13T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 445.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "d22dde3cf202ca47a449c6ef",
+    "dateTime": "2026-10-14T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 130.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "ff49ea609ecba27eb251baec",
+    "dateTime": "2026-10-14T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 55.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "bc0aeac0eadb7c8bb55f56e3",
+    "dateTime": "2026-10-14T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 1056.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "d9eeb4ccd2505b2a3fc46703",
+    "dateTime": "2026-10-14T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 447.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "8dda5b82f9fae6fa12591ad4",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 49000.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "dbe0524f7094a3c1469e1841",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 384.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0112ab1b7f8ed619aa7e5f92",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "Kinokuniya Book Stores (Tbangkok Th",
+    "description": "MISC DR - DEBIT CARD / KINOKUNIYA BOOK STORES / (TBANGKOK TH",
+    "currency": "THB",
+    "amount": 139.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "97bf60a5b8fd82e1fc8a80d0",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "H&M Siam Paragon",
+    "description": "MISC DR - DEBIT CARD / H&M SIAM PARAGON BANGKOK",
+    "currency": "THB",
+    "amount": 598.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "fea8eed9b08d0215793e324d",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "Zara 09-Siam Paragon",
+    "description": "MISC DR - DEBIT CARD / ZARA 09-SIAM PARAGON BANGKOK",
+    "currency": "THB",
+    "amount": 832.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1f8c9b9c7261667ef82740cb",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "8d4d24cd6b918f650606336a",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "Siam Paragon Food Hall",
+    "description": "MISC DR - DEBIT CARD / SIAM PARAGON FOOD HALL BANGKOK",
+    "currency": "THB",
+    "amount": 682.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "038a4ebabbdde5dedab7897d",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "Zara 09-Siam Paragon",
+    "description": "MISC DR - DEBIT CARD / ZARA 09-SIAM PARAGON BANGKOK",
+    "currency": "THB",
+    "amount": 490.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0f870ca2575443504fe8ab36",
+    "dateTime": "2026-10-15T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 466.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5994cf05c2ef49d334e00d3b",
+    "dateTime": "2026-10-16T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 12.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "67f547501aa39569caa52dc2",
+    "dateTime": "2026-10-16T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "CA TRF OUT PROMPTPAY / IKEA / SUKHUMVIT",
+    "currency": "THB",
+    "amount": 326.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "6697ec39f9c650a703ef1383",
+    "dateTime": "2026-10-16T12:00:00+07:00",
+    "vendor": "IKEA",
+    "description": "MISC DR - DEBIT CARD / IKEA - SUKHUMVIT SAMUTPRAKAN",
+    "currency": "THB",
+    "amount": 51.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "2c1d960d39ae054f1defcbd2",
+    "dateTime": "2026-10-16T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 250.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "8f7f06a7f531517c6cc6bed6",
+    "dateTime": "2026-10-16T12:00:00+07:00",
+    "vendor": "LINE Pay",
+    "description": "CA TRF OUT PROMPTPAY / LinePay(*)",
+    "currency": "THB",
+    "amount": 717.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "d895bb80d63291b1b9183571",
+    "dateTime": "2026-10-17T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / BIG C -RAMA 4 BANGKOK TH",
+    "currency": "THB",
+    "amount": 3617.75,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "877073be028487023773e3cd",
+    "dateTime": "2026-10-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 199.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "a0c72e9ee95940135fbf4939",
+    "dateTime": "2026-10-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / GRABTAXI A.RATCHATHEWITH",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "e493462b43809e86a7d7edea",
+    "dateTime": "2026-10-17T12:00:00+07:00",
+    "vendor": "AMUSECO LIMITED",
+    "description": "CA TRF OUT PROMPTPAY / AMUSECO LIMITED",
+    "currency": "THB",
+    "amount": 150.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "661c878ef58033f4d87d5f54",
+    "dateTime": "2026-10-17T12:00:00+07:00",
+    "vendor": "NTT DATA Digital Pay",
+    "description": "CA TRF OUT PROMPTPAY / NTT DATA Digital Pay",
+    "currency": "THB",
+    "amount": 1589.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4b768b5d3fceecc70d7a349d",
+    "dateTime": "2026-10-17T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 249.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7b1dfba18749ab764be8ad36",
+    "dateTime": "2026-10-18T12:00:00+07:00",
+    "vendor": "METROPOLITAN ELECTRI",
+    "description": "CA TRF OUT PROMPTPAY / METROPOLITAN ELECTRI",
+    "currency": "THB",
+    "amount": 3175.57,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0704c03538531c8614390aa3",
+    "dateTime": "2026-10-18T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 132.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "42573d0c100dd9c1446fec9d",
+    "dateTime": "2026-10-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 280.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "e7fe440240c0d7649bb9f820",
+    "dateTime": "2026-10-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 267.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "99b78ce386c64a98365462c3",
+    "dateTime": "2026-10-18T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 332.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "d392bc1ae2d96a28abcc1155",
+    "dateTime": "2026-10-19T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 105.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "213e815f2a47aff427b91e5d",
+    "dateTime": "2026-10-19T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 190.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "2282ae8928348024adbb71fe",
+    "dateTime": "2026-10-19T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 188.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "63fb08808c4b6d7b6970cc95",
+    "dateTime": "2026-10-19T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 47.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b1458182f77e8a9f8231e65b",
+    "dateTime": "2026-10-20T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 81.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "50eaed0a6a1b8c8d774a87e7",
+    "dateTime": "2026-10-20T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 160.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7f9938f972caaf5cb46e2c6d",
+    "dateTime": "2026-10-20T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 59.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "3c432d7666a2bd5c41aa4c9b",
+    "dateTime": "2026-10-20T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 230.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "dfd0d76df1d9b72c7d871a4f",
+    "dateTime": "2026-10-20T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 128.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "8b463a1406d7624fabfd863f",
+    "dateTime": "2026-10-20T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 60.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "7cc60bc06657edc7bee38592",
+    "dateTime": "2026-10-20T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 31.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0ec0fdde36358b06a4ea5e7f",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 168.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0eab52bb5f090f018c5f5dd2",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 157.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "179ec510215179fdf1d9a274",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "PAYMENT BY QR",
+    "description": "CA TRF OUT PROMPTPAY / PAYMENT BY QR",
+    "currency": "THB",
+    "amount": 7.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "2596d4bd16c4ad599db4ae63",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "FARE PAYMENT",
+    "description": "CA TRF OUT PROMPTPAY / FARE PAYMENT",
+    "currency": "THB",
+    "amount": 32.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "e2ae69f45e3c300ad3414c2b",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 25.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b7716b3f0cb6c7b2bcdf50da",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 489.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1a9f1f5d07cb279710179a6c",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 91.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "60a150a5561d21117af16e2a",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 231.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "d788bda72c0b61ec5264615a",
+    "dateTime": "2026-10-21T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 84.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "ba62f02d8173b82c180c6e47",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "BTaskee",
+    "description": "MISC DR - DEBIT CARD / WWW.2C2P.COM*BTASKEE BANGKOK",
+    "currency": "THB",
+    "amount": 600.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1345a482fc87706536d2d2b4",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "PromptPay transfer",
+    "description": "CA TRF OUT PROMPTPAY",
+    "currency": "THB",
+    "amount": 430.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b5cef0cbf5b1b05b74d8e14d",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 565.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "352cb265106159414cf173db",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 297.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "eabde909805ffa3755860ea2",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 108.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "19fde90b692e4a03c2d169ff",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 264.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4d599d8424b5279b2271f436",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 529.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "aa9194f4daed9e2bf0327acd",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 229.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "9417cfc86e4104c18160bcfb",
+    "dateTime": "2026-10-22T12:00:00+07:00",
+    "vendor": "Ca Trf In Promptpay",
+    "description": "CA TRF IN PROMPTPAY",
+    "currency": "THB",
+    "amount": 163.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "051c5cf6be0ac753243d5e23",
+    "dateTime": "2026-10-23T12:00:00+07:00",
+    "vendor": "Siam Paragon Food Hall",
+    "description": "MISC DR - DEBIT CARD / SIAM PARAGON FOOD HALL BANGKOK",
+    "currency": "THB",
+    "amount": 1089.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "390fd9b5ccde88151cfc6827",
+    "dateTime": "2026-10-23T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 60.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "3155a1e6208598892b673420",
+    "dateTime": "2026-10-23T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 296.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0fa6269001078cb7c130df55",
+    "dateTime": "2026-10-23T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 176.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "40ef6324af543e57beb3c73a",
+    "dateTime": "2026-10-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 154.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "31801b298a2644ef92489bb8",
+    "dateTime": "2026-10-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 215.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "229fa7822cc63a5ea887b782",
+    "dateTime": "2026-10-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 50.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4393cd3d9b29e0574a2c5267",
+    "dateTime": "2026-10-24T12:00:00+07:00",
+    "vendor": "AMUSECO LIMITED",
+    "description": "CA TRF OUT PROMPTPAY / AMUSECO LIMITED",
+    "currency": "THB",
+    "amount": 150.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "00464d0d2cd5f931a21ef8ce",
+    "dateTime": "2026-10-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 266.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b7c142c165d4f52afffe2c5e",
+    "dateTime": "2026-10-24T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 220.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "131e234ff6931e5c6ccf2f9e",
+    "dateTime": "2026-10-25T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 179.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "f09d49f6ce7439630099b3ea",
+    "dateTime": "2026-10-25T12:00:00+07:00",
+    "vendor": "Big C",
+    "description": "MISC DR - DEBIT CARD / BIG C -RAMA 4 BANGKOK TH",
+    "currency": "THB",
+    "amount": 3836.5,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "3c30151a0b69d01e12b32398",
+    "dateTime": "2026-10-25T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 63.5,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "dddc8bad5e1ab198b88a5e30",
+    "dateTime": "2026-10-25T12:00:00+07:00",
+    "vendor": "LINE Pay",
+    "description": "CA TRF OUT PROMPTPAY / LinePay(*)",
+    "currency": "THB",
+    "amount": 509.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "1230889e8e796d481cbd974f",
+    "dateTime": "2026-10-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 547.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "64fe73e32c992a9e2e6eb9e4",
+    "dateTime": "2026-10-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 20.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4d2a724e763b1cf2d2c09efe",
+    "dateTime": "2026-10-26T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 37.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "b3e99909749e5967a9938077",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 250.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "3a86f24569865a5e2f2d4ce0",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / B2S-CENTRALWORLD PLAZA / BANGKOK TH",
+    "currency": "THB",
+    "amount": 1154.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "3fda8583a854757499d65b93",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / 788 WATSONS CENTRAL WOR / BANGKOK TH",
+    "currency": "THB",
+    "amount": 308.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "155d16ee3798ec38590db0a1",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 125.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "a6f7b603de5d7a558275dd2e",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "Mjt-Cwp",
+    "description": "MISC DR - DEBIT CARD / MJT-CWP BANGKOK TH",
+    "currency": "THB",
+    "amount": 296.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4a0d267f9961879e2eee1ab9",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 76.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "189d246c7c9e31b3491f471e",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 460.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "fe6f3b217d29f11d94e23974",
+    "dateTime": "2026-10-27T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 225.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "aac3ff46f0fe9b652bebd0f7",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "FARE PAYMENT",
+    "description": "CA TRF OUT PROMPTPAY / FARE PAYMENT",
+    "currency": "THB",
+    "amount": 32.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "93ba1fe1886a6008bedeaccd",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 100.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "91d2ebcdd73af05fe4f12b02",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 223.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "68b348530dba576278f2866c",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 110.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4eb3fe9a70d1d5b779ce59e5",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 170.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5b3900543916637128558b69",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "K Shop",
+    "description": "CA TRF OUT PROMPTPAY / K SHOP (*)",
+    "currency": "THB",
+    "amount": 25.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "34d2c1fea008ebacf2966391",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 75.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "24b910f6bc9003c86ea47f7c",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "5391978171781852mcir2-002/3-8-26",
+    "description": "MISC CREDIT / 5391978171781852mcir2-002/3-8-26",
+    "currency": "THB",
+    "amount": 74.0,
+    "direction": "credit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "707e72c3485124ba5f12ac28",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "5391978171781852mcir2-005/17-8-26",
+    "description": "MISC CREDIT / 5391978171781852mcir2-005/17-8-26",
+    "currency": "THB",
+    "amount": 382.0,
+    "direction": "credit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "711554eef58eb0c24e06c269",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "5391978171781852mcir2-002/7-8-26",
+    "description": "MISC CREDIT / 5391978171781852mcir2-002/7-8-26",
+    "currency": "THB",
+    "amount": 52.0,
+    "direction": "credit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "40f824a82e20431dc80166ad",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "5391978171781852mcir2-002/10-8-26",
+    "description": "MISC CREDIT / 5391978171781852mcir2-002/10-8-26",
+    "currency": "THB",
+    "amount": 130.0,
+    "direction": "credit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "a2cf00a393cf500a16fe712f",
+    "dateTime": "2026-10-28T12:00:00+07:00",
+    "vendor": "5391978171781852mcir2-002/13-8-26",
+    "description": "MISC CREDIT / 5391978171781852mcir2-002/13-8-26",
+    "currency": "THB",
+    "amount": 131.0,
+    "direction": "credit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "5ea036ecb648d785b5acb056",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Agoda payroll / services",
+    "description": "MISC CR / SMART Credit-DC3 / 01 Salary wage pen / CITI 00551797007 Agoda Services C",
+    "currency": "THB",
+    "amount": 191005.5,
+    "direction": "credit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "dcf55b53dd96c7bd1891059a",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "ATM transfer out",
+    "description": "TRF WD SATM",
+    "currency": "THB",
+    "amount": 149400.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "54d7915d39d5952e6d2e7543",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / CENTRAL DEPT.(CENTRAL / WORBANGKOK TH",
+    "currency": "THB",
+    "amount": 1904.63,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "8fbb4a51a0a6ea089765fcae",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Mjt-Cwp",
+    "description": "MISC DR - DEBIT CARD / MJT-CWP BANGKOK TH",
+    "currency": "THB",
+    "amount": 162.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "286a09f18a1bd2ba3adcf81e",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Laem Charoen(C004)-C.Worlbangkok",
+    "description": "MISC DR - DEBIT CARD / LAEM / CHAROEN(C004)-C.WORLBANGKOK",
+    "currency": "THB",
+    "amount": 954.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "58c199255bfa4d6d7507f44c",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / TOPS-CENTRAL WORLD BANGKOK",
+    "currency": "THB",
+    "amount": 1184.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "212b0f872ab221e64f796f5a",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Central Department Store",
+    "description": "MISC DR - DEBIT CARD / MJT-CENTRAL WORLD / FLAGSHIBANGKOK TH",
+    "currency": "THB",
+    "amount": 3240.5,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "fd14fb0a6ad26ea8ebf66512",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 127.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "9e71f96849d99430203bc34e",
+    "dateTime": "2026-10-29T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 362.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "92d9f1ecc490aa1cdb9c567a",
+    "dateTime": "2026-10-30T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 225.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "56fcef5937fced479e2c827a",
+    "dateTime": "2026-10-30T12:00:00+07:00",
+    "vendor": "Grab",
+    "description": "MISC DR - DEBIT CARD / WWW.GRAB.COM BANGKOK TH",
+    "currency": "THB",
+    "amount": 405.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "f173eb64c61114befd02da14",
+    "dateTime": "2026-10-30T12:00:00+07:00",
+    "vendor": "Beam Checkout",
+    "description": "CA TRF OUT PROMPTPAY / BEAM CHECKOUT",
+    "currency": "THB",
+    "amount": 500.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "66e83be02ac4563bae86e14b",
+    "dateTime": "2026-10-30T12:00:00+07:00",
+    "vendor": "Bangkok Bank Merchant",
+    "description": "CA TRF OUT PROMPTPAY / BANGKOK BANK MERCHAN",
+    "currency": "THB",
+    "amount": 847.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "4e34fe53d8aaff8b773ed15b",
+    "dateTime": "2026-10-30T12:00:00+07:00",
+    "vendor": "EmQuartier Gourmet Market",
+    "description": "MISC DR - DEBIT CARD / EMQUARTIER-GOURMET / MARKETBANGKOK TH",
+    "currency": "THB",
+    "amount": 200.0,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "9a99a6d83035a8364a9f3dec",
+    "dateTime": "2026-10-30T12:00:00+07:00",
+    "vendor": "Interest",
+    "description": "INTEREST CREDIT",
+    "currency": "THB",
+    "amount": 63.88,
+    "direction": "credit",
+    "sourceFile": "eStatements.pdf"
+  },
+  {
+    "id": "0e196d6da9a3aec8d0e42da2",
+    "dateTime": "2026-10-30T12:00:00+07:00",
+    "vendor": "Withholding tax",
+    "description": "WITHHOLDING TAX DR",
+    "currency": "THB",
+    "amount": 9.58,
+    "direction": "debit",
+    "sourceFile": "eStatements.pdf"
+  }
+]

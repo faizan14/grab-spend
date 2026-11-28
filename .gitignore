@@ -53,3 +53,7 @@ helper/.browser-profile/
 helper/data/
 helper/node_modules/
 .neon
+
+# Bank statement PDFs (seed JSON is committed; originals live in agent store)
+/data/bank/*.pdf
+
