@@ -35,3 +35,15 @@ export function labelType(type: string): string {
   };
   return map[type.toLowerCase()] ?? type;
 }
+
+/** Format YYYY-MM for Asia/Bangkok month chips. */
+export function labelMonth(month: string): string {
+  const m = /^(\d{4})-(\d{2})$/.exec(month);
+  if (!m) return month;
+  const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, 15));
+  return new Intl.DateTimeFormat("en-GB", {
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(d);
+}

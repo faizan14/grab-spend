@@ -81,10 +81,50 @@ export async function dataMode(
   return "sample";
 }
 
+export type MonthKey = string; // YYYY-MM in Asia/Bangkok
+
+/** Distinct Bangkok calendar months that have spend, newest first. */
+export async function listMonths(owner: string): Promise<MonthKey[]> {
+  const rows = await sql<{ month: string }>(
+    `select to_char(date_time at time zone 'Asia/Bangkok', 'YYYY-MM') as month
+     from transactions
+     where owner = $1
+     group by 1
+     order by 1 desc`,
+    [owner],
+  );
+  return rows.map((r) => r.month).filter(Boolean);
+}
+
+function monthBounds(month: MonthKey): { start: string; end: string } | null {
+  const m = /^(\d{4})-(\d{2})$/.exec(month);
+  if (!m) return null;
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  if (mo < 1 || mo > 12) return null;
+  // Bangkok is UTC+7; month start 00:00 Bangkok = previous day 17:00 UTC
+  const start = new Date(Date.UTC(y, mo - 1, 1, -7, 0, 0));
+  const end = new Date(Date.UTC(y, mo, 1, -7, 0, 0));
+  return { start: start.toISOString(), end: end.toISOString() };
+}
+
 export async function listRecent(
   owner: string,
   limit = 40,
+  month?: MonthKey | null,
 ): Promise<TransactionRow[]> {
+  const bounds = month ? monthBounds(month) : null;
+  if (bounds) {
+    return sql<TransactionRow>(
+      `select * from transactions
+       where owner = $1
+         and date_time >= $2::timestamptz
+         and date_time < $3::timestamptz
+       order by date_time desc
+       limit $4`,
+      [owner, bounds.start, bounds.end, limit],
+    );
+  }
   return sql<TransactionRow>(
     `select * from transactions
      where owner = $1
@@ -109,10 +149,15 @@ function bangkokDayStartIso(daysOffset = 0): string {
   return start.toISOString();
 }
 
-export async function getTotals(owner: string, currency = "THB"): Promise<Totals> {
+export async function getTotals(
+  owner: string,
+  currency = "THB",
+  month?: MonthKey | null,
+): Promise<Totals> {
+  const bounds = month ? monthBounds(month) : null;
   const todayStart = bangkokDayStartIso(0);
   const weekStart = bangkokDayStartIso(-6);
-  const monthStart = (() => {
+  const calendarMonthStart = (() => {
     const fmt = new Intl.DateTimeFormat("en-CA", {
       timeZone: TZ,
       year: "numeric",
@@ -125,35 +170,74 @@ export async function getTotals(owner: string, currency = "THB"): Promise<Totals
     return new Date(Date.UTC(y, m - 1, 1, -7, 0, 0)).toISOString();
   })();
 
-  const sumSince = async (since: string | null) => {
-    const rows = since
-      ? await sql<{ amount: string; count: string }>(
-          `select coalesce(sum(amount),0)::text as amount, count(*)::text as count
-           from transactions where owner = $1 and currency = $2 and date_time >= $3::timestamptz`,
-          [owner, currency, since],
-        )
-      : await sql<{ amount: string; count: string }>(
-          `select coalesce(sum(amount),0)::text as amount, count(*)::text as count
-           from transactions where owner = $1 and currency = $2`,
-          [owner, currency],
-        );
+  const sumRange = async (since: string | null, until: string | null) => {
+    if (since && until) {
+      const rows = await sql<{ amount: string; count: string }>(
+        `select coalesce(sum(amount),0)::text as amount, count(*)::text as count
+         from transactions
+         where owner = $1 and currency = $2
+           and date_time >= $3::timestamptz
+           and date_time < $4::timestamptz`,
+        [owner, currency, since, until],
+      );
+      return {
+        amount: Number(rows[0]?.amount ?? 0),
+        count: Number(rows[0]?.count ?? 0),
+      };
+    }
+    if (since) {
+      const rows = await sql<{ amount: string; count: string }>(
+        `select coalesce(sum(amount),0)::text as amount, count(*)::text as count
+         from transactions
+         where owner = $1 and currency = $2 and date_time >= $3::timestamptz`,
+        [owner, currency, since],
+      );
+      return {
+        amount: Number(rows[0]?.amount ?? 0),
+        count: Number(rows[0]?.count ?? 0),
+      };
+    }
+    const rows = await sql<{ amount: string; count: string }>(
+      `select coalesce(sum(amount),0)::text as amount, count(*)::text as count
+       from transactions where owner = $1 and currency = $2`,
+      [owner, currency],
+    );
     return {
       amount: Number(rows[0]?.amount ?? 0),
       count: Number(rows[0]?.count ?? 0),
     };
   };
 
-  const [today, week, month, all] = await Promise.all([
-    sumSince(todayStart),
-    sumSince(weekStart),
-    sumSince(monthStart),
-    sumSince(null),
+  if (bounds) {
+    const inMonth = async (since: string) => {
+      const start = since > bounds.start ? since : bounds.start;
+      return sumRange(start, bounds.end);
+    };
+    const [today, week, monthTotal] = await Promise.all([
+      inMonth(todayStart),
+      inMonth(weekStart),
+      sumRange(bounds.start, bounds.end),
+    ]);
+    return {
+      today: today.amount,
+      week: week.amount,
+      month: monthTotal.amount,
+      all: monthTotal.amount,
+      count: monthTotal.count,
+    };
+  }
+
+  const [today, week, monthSum, all] = await Promise.all([
+    sumRange(todayStart, null),
+    sumRange(weekStart, null),
+    sumRange(calendarMonthStart, null),
+    sumRange(null, null),
   ]);
 
   return {
     today: today.amount,
     week: week.amount,
-    month: month.amount,
+    month: monthSum.amount,
     all: all.amount,
     count: all.count,
   };
@@ -162,15 +246,28 @@ export async function getTotals(owner: string, currency = "THB"): Promise<Totals
 export async function getBreakdown(
   owner: string,
   currency = "THB",
+  month?: MonthKey | null,
 ): Promise<TypeBreakdown[]> {
-  const rows = await sql<{ type: string; amount: string; count: string }>(
-    `select type, coalesce(sum(amount),0)::text as amount, count(*)::text as count
-     from transactions
-     where owner = $1 and currency = $2
-     group by type
-     order by sum(amount) desc`,
-    [owner, currency],
-  );
+  const bounds = month ? monthBounds(month) : null;
+  const rows = bounds
+    ? await sql<{ type: string; amount: string; count: string }>(
+        `select type, coalesce(sum(amount),0)::text as amount, count(*)::text as count
+         from transactions
+         where owner = $1 and currency = $2
+           and date_time >= $3::timestamptz
+           and date_time < $4::timestamptz
+         group by type
+         order by sum(amount) desc`,
+        [owner, currency, bounds.start, bounds.end],
+      )
+    : await sql<{ type: string; amount: string; count: string }>(
+        `select type, coalesce(sum(amount),0)::text as amount, count(*)::text as count
+         from transactions
+         where owner = $1 and currency = $2
+         group by type
+         order by sum(amount) desc`,
+        [owner, currency],
+      );
   return rows.map((r) => ({
     type: r.type,
     amount: Number(r.amount),

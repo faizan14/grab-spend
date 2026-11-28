@@ -228,6 +228,137 @@ a:hover {
   margin-top: 1.25rem;
 }
 
+.month-filter {
+  margin-bottom: 1.1rem;
+}
+
+.month-filter-label {
+  margin: 0 0 0.45rem;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.month-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.month-chip {
+  appearance: none;
+  border: 1px solid var(--panel-border);
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.month-chip:hover {
+  color: var(--mist);
+  border-color: rgba(124, 255, 178, 0.28);
+}
+
+.month-chip.active {
+  color: var(--ink);
+  background: linear-gradient(135deg, var(--lime), var(--emerald));
+  border-color: transparent;
+  transform: translateY(-1px);
+}
+
+.pie-panel {
+  margin-bottom: 1rem;
+}
+
+.pie-layout {
+  display: grid;
+  grid-template-columns: minmax(180px, 220px) 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.pie-svg {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.35));
+}
+
+.pie-slice {
+  transform-origin: 100px 100px;
+  animation: pie-in 0.7s ease both;
+}
+
+.pie-hole {
+  fill: #0a1a12;
+}
+
+.pie-center-label {
+  fill: var(--muted);
+  font-size: 11px;
+  font-family: var(--font-body);
+}
+
+.pie-center-value {
+  fill: #f2fff7;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: var(--font-display);
+}
+
+.pie-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.pie-legend li {
+  display: grid;
+  grid-template-columns: 0.7rem 1fr auto;
+  gap: 0.55rem;
+  align-items: center;
+  font-size: 0.92rem;
+}
+
+.pie-swatch {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 999px;
+  box-shadow: 0 0 10px rgba(124, 255, 178, 0.2);
+}
+
+.pie-legend-label {
+  color: #eefcf3;
+  font-weight: 600;
+}
+
+.pie-legend-meta {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+}
+
+@keyframes pie-in {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
 .totals-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -583,8 +714,14 @@ kbd {
 @media (max-width: 860px) {
   .totals-grid,
   .dash-columns,
-  .settings-grid {
+  .settings-grid,
+  .pie-layout {
     grid-template-columns: 1fr;
+  }
+
+  .pie-svg {
+    max-width: 200px;
+    margin: 0 auto;
   }
 
   .dash-hero {
