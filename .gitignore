@@ -32,6 +32,14 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
+!.env.example
+
+# helper runtime
+helper/.browser-profile/
+helper/data/
+helper/node_modules/
+helper/.env
 
 # vercel
 .vercel

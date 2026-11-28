@@ -56,7 +56,7 @@ export async function POST(request: Request) {
     const upserted = await upsertBookings(owner, bookings, "live");
 
     await sql(
-      `delete from transactions where owner = $1 and source = 'sample'`,
+      `delete from transactions where owner = $1 and source in ('sample', 'pdf')`,
       [owner],
     );
 

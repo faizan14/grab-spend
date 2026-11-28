@@ -8,7 +8,7 @@ import type { Totals, TypeBreakdown, TransactionRow } from "@/lib/types";
 type StatsPayload = {
   currency: string;
   timezone: string;
-  mode: "live" | "sample";
+  mode: "live" | "pdf" | "sample";
   lastSyncAt: string | null;
   totals: Totals;
   breakdown: TypeBreakdown[];
@@ -78,7 +78,9 @@ export function Dashboard() {
           <h1 className="dash-title fade-up delay-1">Grab Spend</h1>
           <p className="lede fade-up delay-2">
             Family view · totals in THB · Asia/Bangkok.{" "}
-            {stats.mode === "sample" ? (
+            {stats.mode === "pdf" ? (
+              <span className="live-pill">November statement (PDF)</span>
+            ) : stats.mode === "sample" ? (
               <span className="sample-pill">Sample data until owner syncs</span>
             ) : (
               <span className="live-pill">Live bookings</span>

@@ -1,9 +1,9 @@
 import { DATA_OWNER } from "@/lib/owner";
 import {
+  dataMode,
   ensureSampleData,
   getBreakdown,
   getTotals,
-  hasLiveData,
   lastSyncAt,
   listRecent,
 } from "@/lib/transactions";
@@ -15,11 +15,11 @@ export async function GET() {
   const owner = DATA_OWNER;
   await ensureSampleData(owner);
 
-  const [totals, breakdown, recent, live, syncedAt] = await Promise.all([
+  const [totals, breakdown, recent, mode, syncedAt] = await Promise.all([
     getTotals(owner, "THB"),
     getBreakdown(owner, "THB"),
     listRecent(owner, 50),
-    hasLiveData(owner),
+    dataMode(owner),
     lastSyncAt(owner),
   ]);
 
@@ -27,7 +27,7 @@ export async function GET() {
     {
       currency: "THB",
       timezone: "Asia/Bangkok",
-      mode: live ? "live" : "sample",
+      mode,
       lastSyncAt: syncedAt,
       totals,
       breakdown,

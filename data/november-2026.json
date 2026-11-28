@@ -1,0 +1,156 @@
+[
+  {
+    "id": "A-A4QH7N4GW479AV",
+    "dateTime": "2026-11-28T07:34:00+07:00",
+    "type": "food",
+    "taxiType": "GrabFood",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "245.00",
+    "pickUpLocation": "NINE PASTRY - !\"ม$ท22",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A47Q2CVGWRTAAV",
+    "dateTime": "2026-11-23T18:30:00+07:00",
+    "type": "transport",
+    "taxiType": "Standard Bike",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "78.00",
+    "pickUpLocation": "One Bangkok Tower 5 - Pickup/Drop off point (Opposite Australian Embassy)",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A43OFUWGX2UTAV",
+    "dateTime": "2026-11-22T18:54:00+07:00",
+    "type": "food",
+    "taxiType": "GrabFood",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "490.00",
+    "pickUpLocation": "Al rahaman Restaurant (&ล ราฮา+น เรสเทอรอง1) - ถนนมหาเศรษ6",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A3UEO3EGWNWVAV",
+    "dateTime": "2026-11-21T12:00:00+07:00",
+    "type": "mart",
+    "taxiType": "GrabMart",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "385.00",
+    "pickUpLocation": "Homepro - เอส เกตเว: เอก+ย",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A3LTAF8WW94CAV",
+    "dateTime": "2026-11-19T10:14:00+07:00",
+    "type": "transport",
+    "taxiType": "Standard (JustGrab)",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "107.00",
+    "pickUpLocation": "Big C Extra Rama 4 Oishi Exit",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A3HNL6FGWA6QAV",
+    "dateTime": "2026-11-18T09:54:00+07:00",
+    "type": "transport",
+    "taxiType": "Standard Bike",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "47.00",
+    "pickUpLocation": "Rhythm Sukhumvit 36-38",
+    "dropOffLocation": "One Bangkok Tower 5 - Pickup/Drop off point (Opposite Australian Embassy)"
+  },
+  {
+    "id": "A-A3BW7FKWW4XEAV",
+    "dateTime": "2026-11-16T18:41:00+07:00",
+    "type": "transport",
+    "taxiType": "Standard Bike",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "81.00",
+    "pickUpLocation": "One Bangkok Tower 5 - Pickup/Drop off point (Opposite Australian Embassy)",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A39PXE2GWDUEAV",
+    "dateTime": "2026-11-16T11:33:00+07:00",
+    "type": "transport",
+    "taxiType": "Standard Bike",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "44.00",
+    "pickUpLocation": "HEI Schools Bangkok International Kindergarten",
+    "dropOffLocation": "One Bangkok Tower 5 - Pickup/Drop off point (Opposite Australian Embassy)"
+  },
+  {
+    "id": "A-A2KR22PG3XA6AV",
+    "dateTime": "2026-11-11T09:35:00+07:00",
+    "type": "transport",
+    "taxiType": "Standard Bike",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "47.00",
+    "pickUpLocation": "Rhythm Sukhumvit 36-38",
+    "dropOffLocation": "One Bangkok Tower 5 - Pickup/Drop off point (Opposite Australian Embassy)"
+  },
+  {
+    "id": "A-A2I9RCKWXA6NAV",
+    "dateTime": "2026-11-10T18:48:00+07:00",
+    "type": "food",
+    "taxiType": "GrabFood",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "155.00",
+    "pickUpLocation": "Melonpang โอ=>เม?อน@ง - !\"ม$ท 23",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A2I967UWX2X9AV",
+    "dateTime": "2026-11-10T18:40:00+07:00",
+    "type": "food",
+    "taxiType": "GrabFood",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "395.00",
+    "pickUpLocation": "Hasan Biriyani (ฮาAน BCยาD) Halal Indian Food - ถนนเพชรGHIดใหL",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A2I3CCDGWBDVAV",
+    "dateTime": "2026-11-10T17:37:00+07:00",
+    "type": "transport",
+    "taxiType": "Standard Bike",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "81.00",
+    "pickUpLocation": "One Bangkok Tower 5 - Pickup/Drop off point (Opposite Australian Embassy)",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-A26WVUBGWHTNAV",
+    "dateTime": "2026-11-07T19:17:00+07:00",
+    "type": "food",
+    "taxiType": "GrabFood",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "529.00",
+    "pickUpLocation": "Aladeen - !\"ม$ท",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  },
+  {
+    "id": "A-AXGCEHDGXF8HAV",
+    "dateTime": "2026-11-02T13:12:00+07:00",
+    "type": "food",
+    "taxiType": "GrabFood",
+    "receiptType": "Personal",
+    "currency": "THB",
+    "amount": "205.00",
+    "pickUpLocation": "กะเพรา\"นNาง Kaphrao Khun Chang Kaprao - ซอย!\"ม$ท 16",
+    "dropOffLocation": "Rhythm Sukhumvit 36-38"
+  }
+]

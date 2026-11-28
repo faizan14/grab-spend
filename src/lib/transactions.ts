@@ -1,5 +1,5 @@
 import { sql } from "./db";
-import { sampleBookings } from "./mock";
+import { novemberSeedBookings } from "./seed";
 import type { GrabBooking, Totals, TransactionRow, TypeBreakdown } from "./types";
 
 const TZ = "Asia/Bangkok";
@@ -7,7 +7,7 @@ const TZ = "Asia/Bangkok";
 export async function upsertBookings(
   owner: string,
   bookings: GrabBooking[],
-  source: "live" | "sample",
+  source: "live" | "sample" | "pdf",
 ): Promise<number> {
   let n = 0;
   for (const b of bookings) {
@@ -52,15 +52,33 @@ export async function ensureSampleData(owner: string): Promise<void> {
     [owner],
   );
   if (Number(rows[0]?.c ?? 0) > 0) return;
-  await upsertBookings(owner, sampleBookings(), "sample");
+  const bookings = await novemberSeedBookings();
+  await upsertBookings(owner, bookings, "pdf");
 }
 
-export async function hasLiveData(owner: string): Promise<boolean> {
-  const rows = await sql<{ c: string }>(
+/** Replace sample rows with November PDF seed (idempotent upsert). */
+export async function importNovemberPdfSeed(owner: string): Promise<number> {
+  const bookings = await novemberSeedBookings();
+  await sql(`delete from transactions where owner = $1 and source = 'sample'`, [
+    owner,
+  ]);
+  return upsertBookings(owner, bookings, "pdf");
+}
+
+export async function dataMode(
+  owner: string,
+): Promise<"live" | "pdf" | "sample"> {
+  const live = await sql<{ c: string }>(
     `select count(*)::text as c from transactions where owner = $1 and source = 'live'`,
     [owner],
   );
-  return Number(rows[0]?.c ?? 0) > 0;
+  if (Number(live[0]?.c ?? 0) > 0) return "live";
+  const pdf = await sql<{ c: string }>(
+    `select count(*)::text as c from transactions where owner = $1 and source = 'pdf'`,
+    [owner],
+  );
+  if (Number(pdf[0]?.c ?? 0) > 0) return "pdf";
+  return "sample";
 }
 
 export async function listRecent(
