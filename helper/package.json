@@ -1,0 +1,13 @@
+{
+  "name": "grab-spend-helper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.mjs",
+    "watch": "node capture.mjs --watch"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}
