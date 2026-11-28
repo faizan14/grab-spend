@@ -1,5 +1,5 @@
 import { DATA_OWNER } from "@/lib/owner";
-import { ensureBankSeed, listBankByVendor } from "@/lib/bank";
+import { ensureBankSeed, listBankGrouped } from "@/lib/bank";
 
 export const dynamic = "force-dynamic";
 
@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   const owner = DATA_OWNER;
   const seed = await ensureBankSeed(owner);
-  const grouped = await listBankByVendor(owner);
+  const grouped = await listBankGrouped(owner);
 
   return Response.json(
     {
@@ -20,8 +20,10 @@ export async function GET() {
         received: grouped.received,
         count: grouped.count,
         vendors: grouped.vendors.length,
+        categories: grouped.categories.length,
       },
       vendors: grouped.vendors,
+      categories: grouped.categories,
     },
     { headers: { "cache-control": "private, no-store" } },
   );
