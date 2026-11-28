@@ -1,6 +1,11 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
+import {
+  BANK_CATEGORY_ORDER,
+  classifyBankCategory,
+  type BankCategory,
+} from "./bank-categories";
 import { sql } from "./db";
 
 export type BankTxnSeed = {
@@ -26,12 +31,30 @@ export type BankTxnRow = {
   synced_at: string;
 };
 
+export type ClassifiedBankTxn = BankTxnRow & { category: BankCategory };
+
 export type VendorGroup = {
   vendor: string;
+  category: BankCategory;
   amount: number;
   count: number;
-  transactions: BankTxnRow[];
+  transactions: ClassifiedBankTxn[];
 };
+
+export type CategoryGroup = {
+  category: BankCategory;
+  amount: number;
+  count: number;
+  vendors: string[];
+  transactions: ClassifiedBankTxn[];
+};
+
+function classifyRow(row: BankTxnRow): ClassifiedBankTxn {
+  return {
+    ...row,
+    category: classifyBankCategory(row.vendor, row.description, row.direction),
+  };
+}
 
 function txnId(row: BankTxnSeed): string {
   if (row.id?.trim()) return row.id.trim();
@@ -115,11 +138,12 @@ export async function ensureBankSeed(owner: string): Promise<{
   return { seeded: true, count: n };
 }
 
-export async function listBankByVendor(owner: string): Promise<{
+export async function listBankGrouped(owner: string): Promise<{
   spent: number;
   received: number;
   count: number;
   vendors: VendorGroup[];
+  categories: CategoryGroup[];
 }> {
   const rows = await sql<BankTxnRow>(
     `select * from bank_transactions
@@ -128,31 +152,53 @@ export async function listBankByVendor(owner: string): Promise<{
     [owner],
   );
 
-  const map = new Map<string, VendorGroup>();
+  const classified = rows.map(classifyRow);
+  const vendorMap = new Map<string, VendorGroup>();
+  const categoryMap = new Map<BankCategory, CategoryGroup>();
   let spent = 0;
   let received = 0;
-  for (const row of rows) {
+
+  for (const row of classified) {
     const amount = Number(row.amount) || 0;
     if (row.direction === "credit") received += amount;
     else spent += amount;
-    const key = row.vendor || "Unknown";
-    const group = map.get(key) ?? {
-      vendor: key,
+
+    const signed = row.direction === "credit" ? -amount : amount;
+    const vendorKey = row.vendor || "Unknown";
+    const vendorGroup = vendorMap.get(vendorKey) ?? {
+      vendor: vendorKey,
+      category: row.category,
       amount: 0,
       count: 0,
       transactions: [],
     };
-    // Vendor section totals: spend positive, credits reduce the section total.
-    group.amount += row.direction === "credit" ? -amount : amount;
-    group.count += 1;
-    group.transactions.push(row);
-    map.set(key, group);
+    vendorGroup.amount += signed;
+    vendorGroup.count += 1;
+    vendorGroup.transactions.push(row);
+    vendorMap.set(vendorKey, vendorGroup);
+
+    const catGroup = categoryMap.get(row.category) ?? {
+      category: row.category,
+      amount: 0,
+      count: 0,
+      vendors: [],
+      transactions: [],
+    };
+    catGroup.amount += signed;
+    catGroup.count += 1;
+    catGroup.transactions.push(row);
+    if (!catGroup.vendors.includes(vendorKey)) catGroup.vendors.push(vendorKey);
+    categoryMap.set(row.category, catGroup);
   }
 
-  const vendors = [...map.values()].sort((a, b) => {
-    // Prefer highest spend (positive), then largest credit magnitude.
+  const vendors = [...vendorMap.values()].sort((a, b) => {
     if (a.amount !== b.amount) return b.amount - a.amount;
     return a.vendor.localeCompare(b.vendor);
   });
-  return { spent, received, count: rows.length, vendors };
+
+  const categories = BANK_CATEGORY_ORDER.map((c) => categoryMap.get(c))
+    .filter((g): g is CategoryGroup => Boolean(g))
+    .sort((a, b) => b.amount - a.amount);
+
+  return { spent, received, count: rows.length, vendors, categories };
 }
