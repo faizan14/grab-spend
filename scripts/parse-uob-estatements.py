@@ -35,10 +35,10 @@ SKIP = {
     "Balance",
 }
 VENDOR_RULES = [
+    # Specific merchants before mall / market location labels (e.g. UNIQLO-EMQUARTIER).
     (re.compile(r"GRAB", re.I), "Grab"),
     (re.compile(r"K\s*SHOP", re.I), "K Shop"),
     (re.compile(r"BANGKOK BANK MERCHAN", re.I), "Bangkok Bank Merchant"),
-    (re.compile(r"EMQUARTIER|GOURMET\s*MARKET", re.I), "EmQuartier Gourmet Market"),
     (re.compile(r"UNIQLO", re.I), "Uniqlo"),
     (re.compile(r"IKEA", re.I), "IKEA"),
     (re.compile(r"APPLE", re.I), "Apple"),
@@ -54,6 +54,15 @@ VENDOR_RULES = [
     (re.compile(r"MRT|BEM", re.I), "MRT / BEM"),
     (re.compile(r"WITHHOLD", re.I), "Withholding tax"),
     (re.compile(r"INTEREST|BONUS INTEREST", re.I), "Interest"),
+    (re.compile(r"TOPS", re.I), "Tops"),
+    (re.compile(r"H\s*&\s*M|H&M", re.I), "H&M"),
+    (re.compile(r"ZARA", re.I), "Zara"),
+    (re.compile(r"SKECHERS", re.I), "Skechers"),
+    (re.compile(r"KINOKUNIYA", re.I), "Kinokuniya"),
+    (re.compile(r"POWERBUY", re.I), "PowerBuy"),
+    (re.compile(r"WATSONS", re.I), "Watsons"),
+    (re.compile(r"B2S", re.I), "B2S"),
+    (re.compile(r"EMQUARTIER|GOURMET\s*MARKET", re.I), "EmQuartier Gourmet Market"),
     (re.compile(r"CENTRAL", re.I), "Central Department Store"),
 ]
 
@@ -125,6 +134,8 @@ def direction_of(kind: str) -> str:
     if u.startswith("CREDIT ADJ"):
         return "credit"
     if u.startswith("TRF DEP") or u.startswith("FUNDS TRF"):
+        return "credit"
+    if u.startswith("CA TRF IN"):
         return "credit"
     if u == "CASH" or (u.startswith("CASH ") and "WD" not in u):
         return "credit"

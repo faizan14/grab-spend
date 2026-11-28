@@ -50,9 +50,9 @@
     "sourceFile": "eStatements-4.pdf"
   },
   {
-    "id": "6da1bf67906f07bcd6c75901",
+    "id": "e3b60fcbd85ff8ea74a56922",
     "dateTime": "2026-07-31T12:00:00+07:00",
-    "vendor": "EmQuartier Gourmet Market",
+    "vendor": "Uniqlo",
     "description": "MISC DR - DEBIT CARD / UNIQLO-EMQUARTIER BANGKOK",
     "currency": "THB",
     "amount": 2742.0,
@@ -960,9 +960,9 @@
     "sourceFile": "eStatements-3.pdf"
   },
   {
-    "id": "9466feb692bef01e01cf2cf4",
+    "id": "ac494e1b3d29d368974fd399",
     "dateTime": "2026-08-12T12:00:00+07:00",
-    "vendor": "Skechers(00806)-Mega Bangsamutprakan Th",
+    "vendor": "Skechers",
     "description": "MISC DR - DEBIT CARD / SKECHERS(00806)-MEGA / BANGSAMUTPRAKAN TH",
     "currency": "THB",
     "amount": 2166.0,
@@ -2190,9 +2190,9 @@
     "sourceFile": "eStatements-3.pdf"
   },
   {
-    "id": "20701a46c50a7480e71c06d7",
+    "id": "1f7f3626fab85f2e326acff5",
     "dateTime": "2026-08-29T12:00:00+07:00",
-    "vendor": "Central Department Store",
+    "vendor": "H&M",
     "description": "MISC DR - DEBIT CARD / H&M CENTRAL WORLD BANGKOK",
     "currency": "THB",
     "amount": 528.0,
@@ -2620,9 +2620,9 @@
     "sourceFile": "eStatements-2.pdf"
   },
   {
-    "id": "94685c3409002cf6da844024",
+    "id": "238dfdd67d331757ca47c3f2",
     "dateTime": "2026-09-05T12:00:00+07:00",
-    "vendor": "Central Department Store",
+    "vendor": "PowerBuy",
     "description": "MISC DR - DEBIT CARD / POWERBUY-CENTRAL WORLD / BANGKOK TH",
     "currency": "THB",
     "amount": 2790.0,
@@ -3340,13 +3340,13 @@
     "sourceFile": "eStatements-2.pdf"
   },
   {
-    "id": "e9b226bc5599686ccb403b74",
+    "id": "a764b04ebaa11c452cd25237",
     "dateTime": "2026-09-16T12:00:00+07:00",
     "vendor": "Ca Trf In Promptpay",
     "description": "CA TRF IN PROMPTPAY",
     "currency": "THB",
     "amount": 190.0,
-    "direction": "debit",
+    "direction": "credit",
     "sourceFile": "eStatements-2.pdf"
   },
   {
@@ -4500,13 +4500,13 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "c85c8a767e4337ad288232ce",
+    "id": "675f57c203025403709c4aa3",
     "dateTime": "2026-10-08T12:00:00+07:00",
     "vendor": "Ca Trf In Promptpay",
     "description": "CA TRF IN PROMPTPAY",
     "currency": "THB",
     "amount": 377.0,
-    "direction": "debit",
+    "direction": "credit",
     "sourceFile": "eStatements.pdf"
   },
   {
@@ -4800,9 +4800,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "5f1884a1f410124c8d42b7f3",
+    "id": "90afa6ff199cec8697d5983b",
     "dateTime": "2026-10-13T12:00:00+07:00",
-    "vendor": "Kinokuniya Book Stores",
+    "vendor": "Kinokuniya",
     "description": "MISC DR - DEBIT CARD / KINOKUNIYA BOOK STORES BANGKOK",
     "currency": "THB",
     "amount": 1048.0,
@@ -4810,9 +4810,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "aa60df0b0ab6c7d2b497a361",
+    "id": "8700c155964b5640762388b2",
     "dateTime": "2026-10-13T12:00:00+07:00",
-    "vendor": "KINOKUNIYA BOOK STOR",
+    "vendor": "Kinokuniya",
     "description": "CA TRF OUT PROMPTPAY / KINOKUNIYA BOOK STOR",
     "currency": "THB",
     "amount": 932.0,
@@ -4900,9 +4900,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "0112ab1b7f8ed619aa7e5f92",
+    "id": "d6aaa6cc268557e9a5d506be",
     "dateTime": "2026-10-15T12:00:00+07:00",
-    "vendor": "Kinokuniya Book Stores (Tbangkok Th",
+    "vendor": "Kinokuniya",
     "description": "MISC DR - DEBIT CARD / KINOKUNIYA BOOK STORES / (TBANGKOK TH",
     "currency": "THB",
     "amount": 139.0,
@@ -4910,9 +4910,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "97bf60a5b8fd82e1fc8a80d0",
+    "id": "053798239a30a3a81bda1d4d",
     "dateTime": "2026-10-15T12:00:00+07:00",
-    "vendor": "H&M Siam Paragon",
+    "vendor": "H&M",
     "description": "MISC DR - DEBIT CARD / H&M SIAM PARAGON BANGKOK",
     "currency": "THB",
     "amount": 598.0,
@@ -4920,9 +4920,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "fea8eed9b08d0215793e324d",
+    "id": "8fe716485edd85656643e67c",
     "dateTime": "2026-10-15T12:00:00+07:00",
-    "vendor": "Zara 09-Siam Paragon",
+    "vendor": "Zara",
     "description": "MISC DR - DEBIT CARD / ZARA 09-SIAM PARAGON BANGKOK",
     "currency": "THB",
     "amount": 832.0,
@@ -4950,9 +4950,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "038a4ebabbdde5dedab7897d",
+    "id": "98378e74aaed8090a82a8eed",
     "dateTime": "2026-10-15T12:00:00+07:00",
-    "vendor": "Zara 09-Siam Paragon",
+    "vendor": "Zara",
     "description": "MISC DR - DEBIT CARD / ZARA 09-SIAM PARAGON BANGKOK",
     "currency": "THB",
     "amount": 490.0,
@@ -5410,13 +5410,13 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "9417cfc86e4104c18160bcfb",
+    "id": "76fc04987072756b33daae86",
     "dateTime": "2026-10-22T12:00:00+07:00",
     "vendor": "Ca Trf In Promptpay",
     "description": "CA TRF IN PROMPTPAY",
     "currency": "THB",
     "amount": 163.0,
-    "direction": "debit",
+    "direction": "credit",
     "sourceFile": "eStatements.pdf"
   },
   {
@@ -5600,9 +5600,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "3a86f24569865a5e2f2d4ce0",
+    "id": "5acc021dc7d8b91defb5bafa",
     "dateTime": "2026-10-27T12:00:00+07:00",
-    "vendor": "Central Department Store",
+    "vendor": "B2S",
     "description": "MISC DR - DEBIT CARD / B2S-CENTRALWORLD PLAZA / BANGKOK TH",
     "currency": "THB",
     "amount": 1154.0,
@@ -5610,9 +5610,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "3fda8583a854757499d65b93",
+    "id": "786fb81589b4ad1b3de6d0fa",
     "dateTime": "2026-10-27T12:00:00+07:00",
-    "vendor": "Central Department Store",
+    "vendor": "Watsons",
     "description": "MISC DR - DEBIT CARD / 788 WATSONS CENTRAL WOR / BANGKOK TH",
     "currency": "THB",
     "amount": 308.0,
@@ -5840,9 +5840,9 @@
     "sourceFile": "eStatements.pdf"
   },
   {
-    "id": "58c199255bfa4d6d7507f44c",
+    "id": "851cd4a0fa3c14b4d1e3e92a",
     "dateTime": "2026-10-29T12:00:00+07:00",
-    "vendor": "Central Department Store",
+    "vendor": "Tops",
     "description": "MISC DR - DEBIT CARD / TOPS-CENTRAL WORLD BANGKOK",
     "currency": "THB",
     "amount": 1184.0,

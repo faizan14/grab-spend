@@ -123,7 +123,8 @@ export function BankDashboard() {
           <p className="eyebrow fade-up">Bank statement · Thailand</p>
           <h1 className="dash-title fade-up delay-1">Bank transactions</h1>
           <p className="lede fade-up delay-2">
-            Classified from UOB eStatements by category and vendor.{" "}
+            Classified from UOB eStatements by category and vendor. Fees & tax
+            covers bank withholding tax and explicit fee / GST / FX ledger lines.{" "}
             {empty ? (
               <span className="sample-pill">Waiting for bank PDF seed</span>
             ) : (
