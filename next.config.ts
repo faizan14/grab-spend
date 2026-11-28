@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/api/**": ["./data/**/*", "./migrations/**/*"],
     "/*": ["./data/**/*", "./migrations/**/*"],
+    "/bank": ["./data/**/*", "./migrations/**/*"],
   },
   webpack: (config) => {
     config.resolve.extensionAlias = {

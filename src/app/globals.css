@@ -59,12 +59,66 @@ a:hover {
   text-decoration: underline;
 }
 
-.app-root {
+.app-shell {
   position: relative;
   z-index: 1;
-  max-width: 1120px;
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 0;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 1.25rem 1.25rem 3rem;
+  min-height: 100vh;
+}
+
+.app-main {
+  padding: 1.25rem 1.35rem 3rem;
+  min-width: 0;
+}
+
+.side-nav {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100vh;
+  padding: 1.35rem 1rem 1.5rem;
+  border-right: 1px solid var(--panel-border);
+  background: rgba(6, 17, 12, 0.55);
+  backdrop-filter: blur(14px);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.side-brand {
+  padding: 0.25rem 0.55rem;
+}
+
+.side-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.side-link {
+  display: block;
+  padding: 0.7rem 0.85rem;
+  border-radius: 12px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.side-link:hover {
+  color: var(--mist);
+  background: rgba(124, 255, 178, 0.06);
+  text-decoration: none;
+}
+
+.side-link-active {
+  color: var(--ink);
+  background: linear-gradient(135deg, var(--lime), var(--emerald));
 }
 
 .topbar {
@@ -711,11 +765,78 @@ kbd {
   }
 }
 
+.bank-totals {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.vendor-stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.vendor-panel {
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.vendor-head {
+  width: 100%;
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  cursor: pointer;
+  padding: 0.15rem 0 0.35rem;
+  font-family: var(--font-body);
+  text-align: left;
+}
+
+.vendor-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #f2fff7;
+  letter-spacing: -0.02em;
+}
+
+.vendor-sum {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--lime);
+  white-space: nowrap;
+}
+
+.tx-amount.credit {
+  color: var(--gold);
+}
+
 @media (max-width: 860px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .side-nav {
+    position: relative;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--panel-border);
+    padding-bottom: 1rem;
+  }
+
+  .side-nav-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
   .totals-grid,
   .dash-columns,
   .settings-grid,
-  .pie-layout {
+  .pie-layout,
+  .bank-totals {
     grid-template-columns: 1fr;
   }
 
